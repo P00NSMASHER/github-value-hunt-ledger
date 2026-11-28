@@ -179,6 +179,31 @@
       "case_id": null,
       "commercial_reuse_authorized": false,
       "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
+      "first_seen": "2026-11-28",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "lead_id": "192c2123e7a45faa4b363fd3683ab5dedf7295c0299358c8c7b7f69e1e56f894",
+      "model": {
+        "evidence_status": "REVIEW_REQUIRED",
+        "rating_status": "REVIEW_REQUIRED",
+        "synthetic_shipment_only": true,
+        "verified_cash_recovered_cents": 0,
+        "verified_freight_error_cents": null
+      },
+      "origins": [
+        "UNIFIED"
+      ],
+      "publisher_host": "github.com",
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "source_document_ingested": false,
+      "source_kind": "UNCLASSIFIED_PUBLIC_DATASET_LEAD",
+      "source_url": "https://github.com/tayyabmughal676/thakaa-logistics-ai-agent",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH"
+    },
+    {
+      "case_id": null,
+      "commercial_reuse_authorized": false,
+      "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
       "first_seen": "2026-11-27",
       "independent_ground_truth": false,
       "independent_payment_verified": false,
@@ -7034,7 +7059,7 @@
   ],
   "commercial_recovery_allowed": false,
   "customer_contacts_sent": 0,
-  "feed_sha256": "8e241a92cb1777b10fac8c37cd6af5d6dd9d3ba67828bcddd90543436b969e83",
+  "feed_sha256": "878927ed8169bd747bfe75788c363e1422df28ec13851932f3cd7042e7f49fbc",
   "feed_version": "1.1.0",
   "frozen_pack_fixture_sha256_not_original_docs": "6b64c433a0ff717fd0c1d80a0d64b377bc27c96c00d184e08716aa91470c23fa",
   "frozen_v1_historical_cases": 9,
@@ -7046,12 +7071,12 @@
   "pack_version": "1.0.0",
   "production_changes": 0,
   "schema_version": 1,
-  "selected_for_synthetic_proof_gate": 281,
-  "source_pointers_total": 281,
+  "selected_for_synthetic_proof_gate": 282,
+  "source_pointers_total": 282,
   "source_receipts": {
     "lab15_candidate_metadata_sha256": "03174f757952c6823305df45fd824133c919cef396780c815de55e39f9406cd6",
     "lab15_evidence_metadata_sha256": "a5859365a085cbc377eb1bb33a503c0e7bf4ed6bf83ffa64a74ec614a78c26f4",
-    "unified_entries_sha256": "76928e5972370239da5b17f9ebe1a005746dac2150c7182ef90a554cd8359a26"
+    "unified_entries_sha256": "76e76f6d3756280ae0c919eccf0d52a3b66f7d978cac90ae3b6fe264c7734fd9"
   },
   "unsafe_or_unrepresentable_legacy_pointers_skipped": 15,
   "verified_recovered_cash_cents": 0
