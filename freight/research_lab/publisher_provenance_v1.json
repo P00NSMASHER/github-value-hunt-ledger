@@ -1,6 +1,6 @@
 {
   "anchor_set_sha256": "0d7a1f4c0a2ea605e74eddda92e4936ffad3fad2d3dc7e8d5cd31649314fde72",
-  "as_of_utc_date": "2026-11-29",
+  "as_of_utc_date": "2026-11-30",
   "commercial_reuse_approved": false,
   "customer_contact_actions": 0,
   "full_public_responses_fingerprinted": 2,
@@ -75,9 +75,9 @@
     },
     {
       "benchmark_ready": false,
-      "bytes_hashed": 107785,
+      "bytes_hashed": 107877,
       "commercial_reuse_approved": false,
-      "content_sha256": "137975714d45b67361321d177ae0fc9d67b1a8b0c28dc5772e90afc64350f04a",
+      "content_sha256": "63b738103797d4f5be15d74ebabbeca6413537f887bf6e14c4b6dcd624b23dec",
       "engine": "freightrecovery",
       "first_seen": "2026-10-23",
       "head_http_status": 200,
@@ -187,7 +187,7 @@
   },
   "production_changes": 0,
   "publisher_http_responses_observed": 3,
-  "receipt_sha256": "d8631abaf5e399542646748c1b391d69f4b3f946b9d358a4d46cb8577a868e93",
+  "receipt_sha256": "62df9e1c709b720b194fa823b89101ca6345b6e91b9c6abed604511defd077b0",
   "schema_version": 1,
   "scope": "PUBLIC_PUBLISHER_RESPONSE_OBSERVATIONS_NOT_BENCHMARK_TRUTH",
   "source_document_bytes_stored": 0,
