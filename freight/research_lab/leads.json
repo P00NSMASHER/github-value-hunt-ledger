@@ -2390,6 +2390,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "recoveryos"
+      ],
+      "first_seen": "2026-11-30",
+      "id": "264446d14d7373e3a4909b121947b78bad8fc5bcbc328c72ca4d0563e01d1874",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/jdevice/invoiceagent"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "permitplate"
       ],
       "first_seen": "2026-10-28",
@@ -3377,6 +3393,22 @@
       "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
       "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
       "url": "https://github.com/PushpaRathna/NYC-Building-Permit-Explorer"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
+        "recoveryos"
+      ],
+      "first_seen": "2026-11-30",
+      "id": "3a4f89f2e9c88763b206cf5eaff6bd6e0ddefe97b14cda81a8fbcd846954cba6",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/kinhelm-ai-fabric/accounts-payable-invoice-anomaly-detector"
     },
     {
       "commercial_reuse_authorized": false,
@@ -7923,6 +7955,22 @@
       "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
       "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
       "url": "https://zenodo.org/records/22965139"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
+        "recoveryos"
+      ],
+      "first_seen": "2026-11-30",
+      "id": "962cae35340cf998b07c5f7dd73e4ef714736f6b4707db95927639e1e3be08f6",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/Zainab8600/invoiceIQ"
     },
     {
       "commercial_reuse_authorized": false,
@@ -14041,6 +14089,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "76e76f6d3756280ae0c919eccf0d52a3b66f7d978cac90ae3b6fe264c7734fd9",
+  "entries_sha256": "48edf85f131513578914ba6dd20e18de984bfd96d17e79c018edbdd504da61db",
   "schema_version": 1
 }

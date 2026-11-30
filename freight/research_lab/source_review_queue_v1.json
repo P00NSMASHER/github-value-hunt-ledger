@@ -489,10 +489,10 @@
         "known_nyc_community_derivative_views_review_only": 0,
         "official_publisher_host_url_only": 0,
         "pinned_public_anchor_url_only": 1,
-        "third_party_path_topic_hints_only": 34,
+        "third_party_path_topic_hints_only": 37,
         "unclassified_third_party_catalogs_only": 152
       },
-      "catalog_source_associations": 187,
+      "catalog_source_associations": 190,
       "commercial_use_approved": false,
       "independent_benchmark_truth_cases_from_queue": 0,
       "missing_benchmark_evidence": [
@@ -624,10 +624,10 @@
         {
           "benchmark_ready": false,
           "commercial_reuse_authorized": false,
-          "first_seen": "2026-10-24",
+          "first_seen": "2026-11-30",
           "independent_ground_truth": false,
           "original_document_bytes_copied": false,
-          "public_source_url": "https://github.com/jessicachuwn/vendor-payment-audit-analytics",
+          "public_source_url": "https://github.com/jdevice/invoiceagent",
           "publisher_host": "github.com",
           "rank_reason": "THIRD_PARTY_URL_TOPIC_HINT_ONLY",
           "review_gates": [
@@ -635,13 +635,13 @@
             "REUSE_RIGHTS_REVIEW_REQUIRED",
             "ENGINE_SPECIFIC_AUTHORITY_AND_OUTCOME_REVIEW_REQUIRED"
           ],
-          "source_id": "37fee822df6fca821798737de64f11ab1e5a6fe82b51924057dea20a630fcd58",
+          "source_id": "264446d14d7373e3a4909b121947b78bad8fc5bcbc328c72ca4d0563e01d1874",
           "source_provenance_verified": false
         }
       ],
       "ranked_for_manual_evidence_review": 8,
       "readiness": "URL_POINTERS_ONLY_NO_EVIDENCE_PROMOTION",
-      "unverified_candidates_after_url_screen": 187,
+      "unverified_candidates_after_url_screen": 190,
       "url_only_topic_exclusions_not_deleted": 0
     }
   },
@@ -649,12 +649,12 @@
   "independent_outcome_labels_promoted": 0,
   "max_review_candidates_per_engine": 8,
   "production_changes": 0,
-  "queue_sha256": "2ed061b542bc5e29e170f8f1a3bd0c49544d88ef6b1ca3f04bc6656c6115b9ad",
+  "queue_sha256": "aeb4f725822f41335d6bb7ec9d6470b7fcc9db4d803dd6e44d3fc23a0382f05a",
   "ranking_scope_warning": "Public URL host and path rankings are not evidence of publisher authenticity, record relevance, source rights or accuracy.",
   "real_customer_cases_promoted": 0,
   "schema_version": 1,
   "scope": "PUBLIC_URL_REVIEW_ONLY_NEITHER_RIGHTS_NOR_TRUTH_APPROVED",
-  "source_ledger_entries_sha256": "76e76f6d3756280ae0c919eccf0d52a3b66f7d978cac90ae3b6fe264c7734fd9",
-  "unique_public_source_references": 877,
+  "source_ledger_entries_sha256": "48edf85f131513578914ba6dd20e18de984bfd96d17e79c018edbdd504da61db",
+  "unique_public_source_references": 880,
   "verified_recovered_cash_cents": 0
 }
