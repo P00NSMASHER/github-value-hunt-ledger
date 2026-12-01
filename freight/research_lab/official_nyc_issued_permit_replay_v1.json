@@ -1,5 +1,5 @@
 {
-  "as_of_utc_date": "2026-11-30",
+  "as_of_utc_date": "2026-12-01",
   "buyer_opportunity_ground_truth": false,
   "external_customer_contacts": 0,
   "independent_issuance_outcome_labels": 0,
@@ -20,12 +20,12 @@
   "readback_exact_match": 3,
   "readback_missing": 0,
   "readback_unavailable": 0,
-  "receipt_sha256": "62b92ef078290fcec7207c472e20dd6983b53d5dc87a47ec45ae37b8c81db792",
-  "sample_canonical_sha256": "9391b875c595b97f5831265f08ca1987c33e2faca685e6b711ab20ac38b25254",
+  "receipt_sha256": "89ed88222459127f7d96df1b72571ac61bcd5f8d0bd7794953ebc42342eec735",
+  "sample_canonical_sha256": "39abc247a0e14561a8042573b1f198fe2dbd002efed05bd7f006f51e4c2d79b7",
   "sample_count": 20,
   "sample_original_rows_stored": 0,
-  "sample_repeated_source_rows": 9,
-  "sample_unique_source_identities": 11,
+  "sample_repeated_source_rows": 7,
+  "sample_unique_source_identities": 13,
   "schema_version": 1,
   "scope": "ORIGINAL_NYC_PERMIT_SOURCE_READBACK_NOT_INDEPENDENT_OUTCOME",
   "source_errors": [
