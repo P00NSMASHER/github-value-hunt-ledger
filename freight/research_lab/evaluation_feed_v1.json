@@ -179,6 +179,56 @@
       "case_id": null,
       "commercial_reuse_authorized": false,
       "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
+      "first_seen": "2026-12-01",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "lead_id": "2611a64d5a20dadd4133a002ac6a25a0f9c2493847e8f6721ff7a3cd187b8056",
+      "model": {
+        "evidence_status": "REVIEW_REQUIRED",
+        "rating_status": "REVIEW_REQUIRED",
+        "synthetic_shipment_only": true,
+        "verified_cash_recovered_cents": 0,
+        "verified_freight_error_cents": null
+      },
+      "origins": [
+        "UNIFIED"
+      ],
+      "publisher_host": "github.com",
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "source_document_ingested": false,
+      "source_kind": "UNCLASSIFIED_PUBLIC_DATASET_LEAD",
+      "source_url": "https://github.com/gptenv/freight-charge-audit",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH"
+    },
+    {
+      "case_id": null,
+      "commercial_reuse_authorized": false,
+      "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
+      "first_seen": "2026-12-01",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "lead_id": "e9dcccb0fb6ef83b04ed704bcf223a2d0f56d62f2d5d1c0af7a4b83ca477e839",
+      "model": {
+        "evidence_status": "REVIEW_REQUIRED",
+        "rating_status": "REVIEW_REQUIRED",
+        "synthetic_shipment_only": true,
+        "verified_cash_recovered_cents": 0,
+        "verified_freight_error_cents": null
+      },
+      "origins": [
+        "UNIFIED"
+      ],
+      "publisher_host": "github.com",
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "source_document_ingested": false,
+      "source_kind": "UNCLASSIFIED_PUBLIC_DATASET_LEAD",
+      "source_url": "https://github.com/victorashkar/carrier-lane-scorecard",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH"
+    },
+    {
+      "case_id": null,
+      "commercial_reuse_authorized": false,
+      "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
       "first_seen": "2026-11-28",
       "independent_ground_truth": false,
       "independent_payment_verified": false,
@@ -7059,7 +7109,7 @@
   ],
   "commercial_recovery_allowed": false,
   "customer_contacts_sent": 0,
-  "feed_sha256": "7a4be8b40f0d073ae1f3a9875d5019a452c08f0f97072e7e59ea2ec526f3861c",
+  "feed_sha256": "2377273abe665baf4283f19a94de60803587c279b17253ba85fadcd316e817cd",
   "feed_version": "1.1.0",
   "frozen_pack_fixture_sha256_not_original_docs": "6b64c433a0ff717fd0c1d80a0d64b377bc27c96c00d184e08716aa91470c23fa",
   "frozen_v1_historical_cases": 9,
@@ -7071,12 +7121,12 @@
   "pack_version": "1.0.0",
   "production_changes": 0,
   "schema_version": 1,
-  "selected_for_synthetic_proof_gate": 282,
-  "source_pointers_total": 282,
+  "selected_for_synthetic_proof_gate": 284,
+  "source_pointers_total": 284,
   "source_receipts": {
     "lab15_candidate_metadata_sha256": "03174f757952c6823305df45fd824133c919cef396780c815de55e39f9406cd6",
     "lab15_evidence_metadata_sha256": "a5859365a085cbc377eb1bb33a503c0e7bf4ed6bf83ffa64a74ec614a78c26f4",
-    "unified_entries_sha256": "48edf85f131513578914ba6dd20e18de984bfd96d17e79c018edbdd504da61db"
+    "unified_entries_sha256": "f4650659b28f9db3c34ae26335fa57c541c0bfa85ab3d0bc1faa724bbcd7750b"
   },
   "unsafe_or_unrepresentable_legacy_pointers_skipped": 15,
   "verified_recovered_cash_cents": 0

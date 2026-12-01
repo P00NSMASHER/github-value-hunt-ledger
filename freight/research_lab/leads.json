@@ -2326,6 +2326,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "freightrecovery"
+      ],
+      "first_seen": "2026-12-01",
+      "id": "2611a64d5a20dadd4133a002ac6a25a0f9c2493847e8f6721ff7a3cd187b8056",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/gptenv/freight-charge-audit"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "capturebrief"
       ],
       "first_seen": "2026-10-23",
@@ -12765,6 +12781,22 @@
       "engines": [
         "freightrecovery"
       ],
+      "first_seen": "2026-12-01",
+      "id": "e9dcccb0fb6ef83b04ed704bcf223a2d0f56d62f2d5d1c0af7a4b83ca477e839",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/victorashkar/carrier-lane-scorecard"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
+        "freightrecovery"
+      ],
       "first_seen": "2026-10-23",
       "id": "ea8c19d80d25580407260cfddc10e5d474f2db7c3cf126e3b958b90481e2f212",
       "independent_ground_truth": false,
@@ -14089,6 +14121,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "48edf85f131513578914ba6dd20e18de984bfd96d17e79c018edbdd504da61db",
+  "entries_sha256": "f4650659b28f9db3c34ae26335fa57c541c0bfa85ab3d0bc1faa724bbcd7750b",
   "schema_version": 1
 }
