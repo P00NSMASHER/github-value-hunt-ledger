@@ -1,6 +1,6 @@
 {
   "api_metrics": {
-    "api_requests": 67,
+    "api_requests": 68,
     "known_revision_skips": 0,
     "rate_limit_sleeps": 0,
     "retries": 0,
@@ -21,6 +21,7 @@
       "published_license_spdx": "MIT",
       "pushed_at": "2026-11-06T23:31:51Z",
       "repository": "ast-grep/ast-grep",
+      "retained_unreviewed": true,
       "root_code_signals": [
         ".github",
         "cargo.toml",
@@ -66,11 +67,11 @@
       "default_branch": "master",
       "description": "OWASP dep-scan is a next-generation security and risk audit tool based on known vulnerabilities, advisories, and license limitations for project dependencies. Both local repositories and container images are supported as the input, and the tool is ideal for integration.",
       "discovery_query": "dependency license audit",
-      "exact_revision": "19c44132b5d3433970e8f5623ed4b68278478c42",
-      "forks": 140,
+      "exact_revision": "7c63febc5d65107d04a2d45bbca5c4210be65fab",
+      "forks": 146,
       "primary_language": "Python",
       "published_license_spdx": "MIT",
-      "pushed_at": "2026-11-06T02:32:04Z",
+      "pushed_at": "2026-12-04T01:29:44Z",
       "repository": "owasp-dep-scan/dep-scan",
       "root_code_signals": [
         ".github",
@@ -79,8 +80,8 @@
         "pyproject.toml",
         "test"
       ],
-      "size_kb": 22488,
-      "stars": 1329,
+      "size_kb": 40641,
+      "stars": 1478,
       "status": "PRE_VERIFICATION_CANDIDATE",
       "topics": [
         "compliance",
@@ -107,11 +108,11 @@
         "license_metadata": 5,
         "not_archived": 5,
         "root_code_signals": 11,
-        "stars": 12,
+        "stars": 13,
         "substantive_size": 4,
         "topics": 5
       },
-      "triage_score": 65,
+      "triage_score": 66,
       "url": "https://github.com/owasp-dep-scan/dep-scan"
     },
     {
@@ -173,6 +174,7 @@
       "published_license_spdx": "UNKNOWN",
       "pushed_at": "2026-11-05T23:47:18Z",
       "repository": "mondaycom/vibe",
+      "retained_unreviewed": true,
       "root_code_signals": [
         ".github",
         "package.json"
@@ -221,11 +223,11 @@
       "default_branch": "trunk",
       "description": "TypeScript geospatial SDK: one protocol-neutral contract over GeoServices REST, OGC API, STAC, WMS/WMTS/WFS, and OData \u2014 MapLibre-first runtime, GIS widget-migration codemod, and a platform-free MCP server.",
       "discovery_query": "typescript codemod",
-      "exact_revision": "7346a0b9c8da5673b9b15a2e88f092476b97f993",
-      "forks": 1,
+      "exact_revision": "713170ccb8f8a367da52524e81f2af8c9a7019ba",
+      "forks": 2,
       "primary_language": "TypeScript",
       "published_license_spdx": "Apache-2.0",
-      "pushed_at": "2026-11-07T04:28:14Z",
+      "pushed_at": "2026-12-04T15:12:45Z",
       "repository": "honua-io/honua-sdk-js",
       "root_code_signals": [
         ".github",
@@ -234,8 +236,8 @@
         "src",
         "test"
       ],
-      "size_kb": 1795521,
-      "stars": 5,
+      "size_kb": 2006781,
+      "stars": 9,
       "status": "PRE_VERIFICATION_CANDIDATE",
       "topics": [
         "geojson",
@@ -263,11 +265,11 @@
         "license_metadata": 5,
         "not_archived": 5,
         "root_code_signals": 13,
-        "stars": 3,
+        "stars": 4,
         "substantive_size": 2,
         "topics": 5
       },
-      "triage_score": 53,
+      "triage_score": 54,
       "url": "https://github.com/honua-io/honua-sdk-js"
     },
     {
@@ -421,6 +423,7 @@
       "published_license_spdx": "MIT",
       "pushed_at": "2026-11-05T13:27:41Z",
       "repository": "sprintsynergyio/playwright-migrate",
+      "retained_unreviewed": true,
       "root_code_signals": [
         ".github",
         "package.json",
@@ -470,6 +473,7 @@
       "published_license_spdx": "MIT",
       "pushed_at": "2026-11-06T20:46:16Z",
       "repository": "SebHenn/dotnet-tia",
+      "retained_unreviewed": true,
       "root_code_signals": [
         ".github",
         "src",
@@ -549,6 +553,50 @@
       },
       "triage_score": 51,
       "url": "https://github.com/adityareddy-dev/otel-js-upgrade"
+    },
+    {
+      "archived": false,
+      "default_branch": "main",
+      "description": "AST-based TypeScript codemod to migrate Prisma 7 queries to Prisma 8's fluent ORM API",
+      "discovery_query": "typescript codemod",
+      "exact_revision": "50b8c5b2c216e6a408375280e6e4fddd4706024a",
+      "forks": 0,
+      "primary_language": "TypeScript",
+      "published_license_spdx": "MIT",
+      "pushed_at": "2026-12-04T09:12:32Z",
+      "repository": "jeeva-m-21/prisma-v8-codemod",
+      "root_code_signals": [
+        ".github",
+        "package.json",
+        "src",
+        "tests"
+      ],
+      "size_kb": 377,
+      "stars": 2,
+      "status": "PRE_VERIFICATION_CANDIDATE",
+      "topics": [
+        "ast",
+        "codemod",
+        "migration",
+        "orm",
+        "prisma",
+        "prisma-8",
+        "ts-morph",
+        "typescript"
+      ],
+      "triage_components": {
+        "activity": 15,
+        "description": 4,
+        "forks": 0,
+        "license_metadata": 5,
+        "not_archived": 5,
+        "root_code_signals": 11,
+        "stars": 2,
+        "substantive_size": 4,
+        "topics": 5
+      },
+      "triage_score": 51,
+      "url": "https://github.com/jeeva-m-21/prisma-v8-codemod"
     },
     {
       "archived": false,
@@ -702,33 +750,29 @@
     },
     {
       "archived": false,
-      "default_branch": "develop",
-      "description": "Automated, verified migrations for breaking npm SDK upgrades (Firebase Admin, Stripe). Self-maintaining APIs.",
+      "default_branch": "main",
+      "description": "Pi package that records codemode script write time and execute time, one SQLite file per session.",
       "discovery_query": "typescript codemod",
-      "exact_revision": "c840bbf55bd34dc2901988a95cded63b4353167c",
+      "exact_revision": "dc1f1866212dfbba37150c2f6eb265ad96138994",
       "forks": 0,
       "primary_language": "TypeScript",
       "published_license_spdx": "MIT",
-      "pushed_at": "2026-11-04T12:28:53Z",
-      "repository": "ivanDev237/upstreamfix",
-      "retained_unreviewed": true,
+      "pushed_at": "2026-12-04T11:39:11Z",
+      "repository": "hyein-cbio/pi-codemode-usage",
       "root_code_signals": [
         ".github",
         "package.json",
         "src",
         "test"
       ],
-      "size_kb": 1120,
+      "size_kb": 276,
       "stars": 1,
       "status": "PRE_VERIFICATION_CANDIDATE",
       "topics": [
-        "codemod",
-        "developer-tools",
-        "firebase-admin",
-        "migration",
-        "nodejs",
-        "sdk",
-        "stripe",
+        "codemode",
+        "pi-extension",
+        "pi-package",
+        "sqlite",
         "typescript"
       ],
       "triage_components": {
@@ -743,68 +787,12 @@
         "topics": 5
       },
       "triage_score": 49,
-      "url": "https://github.com/ivanDev237/upstreamfix"
-    },
-    {
-      "archived": false,
-      "default_branch": "main",
-      "description": "Upgrade agent for TypeScript apps: when an API changes, Shim opens one tested pull request. First up: Vercel AI SDK 6 to 7",
-      "discovery_query": "typescript codemod",
-      "exact_revision": "d524fe0eb0ddb01fc875b366f80950b4200c4f0b",
-      "forks": 0,
-      "primary_language": "TypeScript",
-      "published_license_spdx": "MIT",
-      "pushed_at": "2026-11-07T04:14:51Z",
-      "repository": "JayanthMalladi/shim",
-      "root_code_signals": [
-        ".github",
-        "package.json",
-        "src",
-        "test"
-      ],
-      "size_kb": 9564,
-      "stars": 1,
-      "status": "PRE_VERIFICATION_CANDIDATE",
-      "topics": [
-        "ai",
-        "ai-agents",
-        "ai-sdk",
-        "automation",
-        "breaking-changes",
-        "cli",
-        "codemod",
-        "depenedency-management",
-        "developer-tools",
-        "devtools",
-        "llm",
-        "migration",
-        "nodejs",
-        "pull-requests",
-        "refactoring",
-        "static-analysis",
-        "ts-morph",
-        "typescript",
-        "upgrade",
-        "vercel-ai-sdk"
-      ],
-      "triage_components": {
-        "activity": 15,
-        "description": 4,
-        "forks": 0,
-        "license_metadata": 5,
-        "not_archived": 5,
-        "root_code_signals": 10,
-        "stars": 1,
-        "substantive_size": 4,
-        "topics": 5
-      },
-      "triage_score": 49,
-      "url": "https://github.com/JayanthMalladi/shim"
+      "url": "https://github.com/hyein-cbio/pi-codemode-usage"
     }
   ],
   "catalogs": [],
   "evidence_gate": "Require exact source revision, license verification, measured baseline-versus-after engineer time, passing target-specific checks and working integration before recording time saved.",
-  "generated_at": "2026-11-07T04:55:01.651525+00:00",
+  "generated_at": "2026-12-04T22:08:52.401854+00:00",
   "mission": "Engineering time reduction: find technically inspectable GitHub code, codemods, test selection, reproducible builds and debugging automation applicable across active projects; target substantial measured reductions in engineering hours, not novelty scores.",
   "project": "engineering-acceleration",
   "risk_review": [],
