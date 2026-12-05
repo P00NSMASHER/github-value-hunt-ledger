@@ -1765,6 +1765,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "capturebrief"
+      ],
+      "first_seen": "2026-12-04",
+      "id": "1e7ee8e0932a39d08c4d9e066ce2a2816a6e255493a8fa635f74672fb6075a5f",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "zenodo.org",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://zenodo.org/records/24844479"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "permitplate"
       ],
       "first_seen": "2026-10-23",
@@ -14137,6 +14153,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "d0f031080dbd5ac45972a3f8322b9412b86dacad49e6af494c6a60217b13ddfd",
+  "entries_sha256": "a7e5535785638e5c4105e304c64c6e4470970623a945139d49b4588c7d71fc1d",
   "schema_version": 1
 }
