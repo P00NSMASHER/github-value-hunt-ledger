@@ -1,5 +1,5 @@
 {
-  "as_of_utc_date": "2026-12-05",
+  "as_of_utc_date": "2026-12-06",
   "buyer_opportunity_ground_truth": false,
   "external_customer_contacts": 0,
   "independent_issuance_outcome_labels": 0,
@@ -11,26 +11,25 @@
   "production_changes": 0,
   "published_source_terms": "https://www.nyc.gov/opendata/get-started/FAQs",
   "publisher_status_classifications": {
-    "publisher_issue_date_present": 20,
+    "publisher_issue_date_present": 0,
     "publisher_not_yet_issued_marker": 0
   },
   "readback_ambiguous": 0,
   "readback_changed": 0,
-  "readback_checked": 3,
-  "readback_exact_match": 2,
+  "readback_checked": 0,
+  "readback_exact_match": 0,
   "readback_missing": 0,
-  "readback_unavailable": 1,
-  "receipt_sha256": "8c8a0150ad58be8ae831550c32a750425c10049fcf422359612796c7b2ed78d9",
-  "sample_canonical_sha256": "9cbf0f8dd79f39f5fe5ae439d229b4ed01a02f6ce024581a0a497d1cad3eeca8",
-  "sample_count": 20,
+  "readback_unavailable": 0,
+  "receipt_sha256": "68d7b143d1c72caddbc5d7aedd3fb02f7ad9b7f90e4c5fd99ff26102929c2646",
+  "sample_canonical_sha256": null,
+  "sample_count": 0,
   "sample_original_rows_stored": 0,
-  "sample_repeated_source_rows": 3,
-  "sample_unique_source_identities": 17,
+  "sample_repeated_source_rows": 0,
+  "sample_unique_source_identities": 0,
   "schema_version": 1,
   "scope": "ORIGINAL_NYC_PERMIT_SOURCE_READBACK_NOT_INDEPENDENT_OUTCOME",
   "source_errors": [
-    "DUPLICATE_SOURCE_IDENTITIES",
-    "PUBLISHER_ROW_READBACK_INCOMPLETE"
+    "PUBLISHER_UNAVAILABLE"
   ],
   "source_specific_commercial_license_verified": false,
   "status": "PUBLISHER_REPLAY_DEGRADED",
