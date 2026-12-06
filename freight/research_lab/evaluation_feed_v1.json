@@ -204,6 +204,56 @@
       "case_id": null,
       "commercial_reuse_authorized": false,
       "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
+      "first_seen": "2026-12-06",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "lead_id": "2b011044921383589d2594091ddbe1d0cb88ba825acf29beff87c08a684dc4f5",
+      "model": {
+        "evidence_status": "REVIEW_REQUIRED",
+        "rating_status": "REVIEW_REQUIRED",
+        "synthetic_shipment_only": true,
+        "verified_cash_recovered_cents": 0,
+        "verified_freight_error_cents": null
+      },
+      "origins": [
+        "UNIFIED"
+      ],
+      "publisher_host": "github.com",
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "source_document_ingested": false,
+      "source_kind": "UNCLASSIFIED_PUBLIC_DATASET_LEAD",
+      "source_url": "https://github.com/chasebuilds/freight-audit",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH"
+    },
+    {
+      "case_id": null,
+      "commercial_reuse_authorized": false,
+      "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
+      "first_seen": "2026-12-06",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "lead_id": "eeb5dae966c3674e2e127f007d774ba3a1a5608a82fc14234dac1bf6bc47604d",
+      "model": {
+        "evidence_status": "REVIEW_REQUIRED",
+        "rating_status": "REVIEW_REQUIRED",
+        "synthetic_shipment_only": true,
+        "verified_cash_recovered_cents": 0,
+        "verified_freight_error_cents": null
+      },
+      "origins": [
+        "UNIFIED"
+      ],
+      "publisher_host": "zenodo.org",
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "source_document_ingested": false,
+      "source_kind": "UNCLASSIFIED_PUBLIC_DATASET_LEAD",
+      "source_url": "https://zenodo.org/records/24890002",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH"
+    },
+    {
+      "case_id": null,
+      "commercial_reuse_authorized": false,
+      "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
       "first_seen": "2026-12-02",
       "independent_ground_truth": false,
       "independent_payment_verified": false,
@@ -7159,7 +7209,7 @@
   ],
   "commercial_recovery_allowed": false,
   "customer_contacts_sent": 0,
-  "feed_sha256": "4ab4323a30a5ba49c6f961385c563a6f55d77976a3bb47b23f9a35dee93b56e7",
+  "feed_sha256": "214aeb7d54fcbaf8e1ddb1afb2a10e6e79e1e886d2df533b699c7423b88be998",
   "feed_version": "1.1.0",
   "frozen_pack_fixture_sha256_not_original_docs": "6b64c433a0ff717fd0c1d80a0d64b377bc27c96c00d184e08716aa91470c23fa",
   "frozen_v1_historical_cases": 9,
@@ -7171,12 +7221,12 @@
   "pack_version": "1.0.0",
   "production_changes": 0,
   "schema_version": 1,
-  "selected_for_synthetic_proof_gate": 286,
-  "source_pointers_total": 286,
+  "selected_for_synthetic_proof_gate": 288,
+  "source_pointers_total": 288,
   "source_receipts": {
     "lab15_candidate_metadata_sha256": "03174f757952c6823305df45fd824133c919cef396780c815de55e39f9406cd6",
     "lab15_evidence_metadata_sha256": "a5859365a085cbc377eb1bb33a503c0e7bf4ed6bf83ffa64a74ec614a78c26f4",
-    "unified_entries_sha256": "a7e3efa595907ff462ea2718cb9e4eaf35ce6f61adbffdf638c567e56782dce4"
+    "unified_entries_sha256": "b7bbf8ccc64b4d24ac44f263bfc78e1e8324d3c82527d2abe56ec2a33cc9b6bd"
   },
   "unsafe_or_unrepresentable_legacy_pointers_skipped": 15,
   "verified_recovered_cash_cents": 0
