@@ -179,6 +179,31 @@
       "case_id": null,
       "commercial_reuse_authorized": false,
       "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
+      "first_seen": "2026-12-06",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "lead_id": "101489717b411998da0ca033c55ca53d0bd8023082711397ae128914e1b73340",
+      "model": {
+        "evidence_status": "REVIEW_REQUIRED",
+        "rating_status": "REVIEW_REQUIRED",
+        "synthetic_shipment_only": true,
+        "verified_cash_recovered_cents": 0,
+        "verified_freight_error_cents": null
+      },
+      "origins": [
+        "UNIFIED"
+      ],
+      "publisher_host": "github.com",
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "source_document_ingested": false,
+      "source_kind": "UNCLASSIFIED_PUBLIC_DATASET_LEAD",
+      "source_url": "https://github.com/andrew-myers-collab/freight-invoice-auditor",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH"
+    },
+    {
+      "case_id": null,
+      "commercial_reuse_authorized": false,
+      "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
       "first_seen": "2026-12-02",
       "independent_ground_truth": false,
       "independent_payment_verified": false,
@@ -7134,7 +7159,7 @@
   ],
   "commercial_recovery_allowed": false,
   "customer_contacts_sent": 0,
-  "feed_sha256": "b9f5a9e001d758b1c49e7fb25ba0923c2e84fe9040c6d3a08342bee0f6b0d68a",
+  "feed_sha256": "4ab4323a30a5ba49c6f961385c563a6f55d77976a3bb47b23f9a35dee93b56e7",
   "feed_version": "1.1.0",
   "frozen_pack_fixture_sha256_not_original_docs": "6b64c433a0ff717fd0c1d80a0d64b377bc27c96c00d184e08716aa91470c23fa",
   "frozen_v1_historical_cases": 9,
@@ -7146,12 +7171,12 @@
   "pack_version": "1.0.0",
   "production_changes": 0,
   "schema_version": 1,
-  "selected_for_synthetic_proof_gate": 285,
-  "source_pointers_total": 285,
+  "selected_for_synthetic_proof_gate": 286,
+  "source_pointers_total": 286,
   "source_receipts": {
     "lab15_candidate_metadata_sha256": "03174f757952c6823305df45fd824133c919cef396780c815de55e39f9406cd6",
     "lab15_evidence_metadata_sha256": "a5859365a085cbc377eb1bb33a503c0e7bf4ed6bf83ffa64a74ec614a78c26f4",
-    "unified_entries_sha256": "a7e5535785638e5c4105e304c64c6e4470970623a945139d49b4588c7d71fc1d"
+    "unified_entries_sha256": "a7e3efa595907ff462ea2718cb9e4eaf35ce6f61adbffdf638c567e56782dce4"
   },
   "unsafe_or_unrepresentable_legacy_pointers_skipped": 15,
   "verified_recovered_cash_cents": 0
