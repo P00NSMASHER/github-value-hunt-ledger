@@ -1,5 +1,5 @@
 {
-  "as_of_utc_date": "2026-12-06",
+  "as_of_utc_date": "2026-12-07",
   "buyer_opportunity_truth": false,
   "contract_award_window": [
     "2025-10-01",
@@ -35,14 +35,14 @@
   "publisher_readbacks_unavailable": 2,
   "publisher_source_anchor_id": "c95ab3d08065c413405b611483719c147a03d675d8d736ed2321a924f368421e",
   "realized_recovery_cents": 0,
-  "receipt_sha256": "8f4740e94a5895ef075eb9ee6c952135dd94131230e72b00f4402d7105b3eb5f",
+  "receipt_sha256": "b43c98f74674d64064350ba45721505fd430cea3ae333c2450b8e5a5141272e9",
   "recipient_identifiers_stored": 0,
   "repeated_source_rows": 0,
-  "sample_net_awarded_amount_minor": 47049262481415,
+  "sample_net_awarded_amount_minor": 47293190361655,
   "sample_rows": 12,
   "schema_version": 1,
   "scope": "ORIGINAL_FEDERAL_CONTRACT_AWARD_SAME_PUBLISHER_READBACK_ONLY",
-  "source_canonical_sample_sha256": "947a5691432de64aee3b08039fd4a8f5d7dfd7f4e4aefd1c4627996ad6960a33",
+  "source_canonical_sample_sha256": "15dbe0ea7eb5142067e8eea32ffb9244d2ba82f5030e97227784a52e63588e55",
   "source_endpoint_type": "USA_SPENDING_V2_PUBLIC_AWARD_SEARCH",
   "source_errors": [
     "READBACK_INCOMPLETE"
