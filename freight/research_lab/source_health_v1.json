@@ -44,15 +44,15 @@
       "official_publisher_host_only": 1,
       "other_allowlisted_host_only": 0,
       "readiness": "UNVERIFIED_SOURCE_METADATA_ONLY",
-      "source_pointers": 190,
-      "third_party_catalog_host_only": 189,
+      "source_pointers": 191,
+      "third_party_catalog_host_only": 190,
       "usable_as_engine_ground_truth": false,
       "wrong_topic_url_heuristic_review_only": 0
     }
   },
-  "first_seen_in_last_seven_calendar_days": 8,
+  "first_seen_in_last_seven_calendar_days": 9,
   "independent_payment_verification_cases": 0,
-  "latest_first_seen": "2026-12-06",
+  "latest_first_seen": "2026-12-07",
   "limitations": [
     "Publisher host identity does not establish source authenticity, rights, relevance or ground truth.",
     "URL-only topic flags are screening heuristics, not verified classifications.",
@@ -63,7 +63,7 @@
   "publisher_host_counts": {
     "api.usaspending.gov": 1,
     "data.cityofnewyork.us": 36,
-    "github.com": 287,
+    "github.com": 288,
     "media.cadc.uscourts.gov": 1,
     "sam.gov": 1,
     "www.cbca.gov": 4,
@@ -80,8 +80,8 @@
   "receipt_type": "UNVERIFIED_SOURCE_CANDIDATE_QUALITY_COUNTS",
   "schema_version": 1,
   "source_document_bytes_stored": 0,
-  "source_ledger_entries_sha256": "b7bbf8ccc64b4d24ac44f263bfc78e1e8324d3c82527d2abe56ec2a33cc9b6bd",
-  "unique_source_pointers": 888,
+  "source_ledger_entries_sha256": "b09448869d959dec65d12d999910b0aa45737c47a227f8dac131a1451f558246",
+  "unique_source_pointers": 889,
   "verified_original_document_benchmark_truth_cases": 0,
   "verified_recovered_cash_cents": 0
 }

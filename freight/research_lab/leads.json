@@ -2824,6 +2824,22 @@
       "engines": [
         "recoveryos"
       ],
+      "first_seen": "2026-12-07",
+      "id": "30e3ef63ae1b95a4f654cbce7a5dfefc19873a5f9b41222c272c481866bedebe",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/wandyirawan/belimbing"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
+        "recoveryos"
+      ],
       "first_seen": "2026-10-23",
       "id": "310ee85baf941390d4e864c5703706f2d0e6eaa2475d97ec54aac3d3c15fc45b",
       "independent_ground_truth": false,
@@ -14217,6 +14233,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "b7bbf8ccc64b4d24ac44f263bfc78e1e8324d3c82527d2abe56ec2a33cc9b6bd",
+  "entries_sha256": "b09448869d959dec65d12d999910b0aa45737c47a227f8dac131a1451f558246",
   "schema_version": 1
 }

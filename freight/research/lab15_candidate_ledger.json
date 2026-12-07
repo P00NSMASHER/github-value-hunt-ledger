@@ -1,7 +1,19 @@
 {
-  "digest_sha256": "03174f757952c6823305df45fd824133c919cef396780c815de55e39f9406cd6",
+  "digest_sha256": "d754f091a513831e6dc9809ca86f19268bb03506e062cd95f097d210ec7850a6",
   "lab": 15,
   "leads": [
+    {
+      "actual_cash_recovery_verified": false,
+      "customer_use_authorized": false,
+      "first_seen": "2026-12-07",
+      "id": "0f8c00e8e0cffd9f2d772452dc59692478bbd0927e74676e921f2af38ce61e86",
+      "invoice_bytes_archived": false,
+      "provider": "datacite",
+      "rated_ground_truth_verified": false,
+      "status": "CANDIDATE_ONLY_RIGHTS_AND_TRUTH_UNVERIFIED",
+      "title": "datacite freight research candidate",
+      "url": "https://doi.org/10.5281/zenodo.24720617"
+    },
     {
       "actual_cash_recovery_verified": false,
       "customer_use_authorized": false,
