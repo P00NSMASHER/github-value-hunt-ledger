@@ -179,6 +179,56 @@
       "case_id": null,
       "commercial_reuse_authorized": false,
       "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
+      "first_seen": "2026-12-08",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "lead_id": "2ff4256bab0c51e81836f3323f003ef2a55d3862e2f5bacdd3f6adc655c3b335",
+      "model": {
+        "evidence_status": "REVIEW_REQUIRED",
+        "rating_status": "REVIEW_REQUIRED",
+        "synthetic_shipment_only": true,
+        "verified_cash_recovered_cents": 0,
+        "verified_freight_error_cents": null
+      },
+      "origins": [
+        "UNIFIED"
+      ],
+      "publisher_host": "zenodo.org",
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "source_document_ingested": false,
+      "source_kind": "UNCLASSIFIED_PUBLIC_DATASET_LEAD",
+      "source_url": "https://zenodo.org/records/24964439",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH"
+    },
+    {
+      "case_id": null,
+      "commercial_reuse_authorized": false,
+      "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
+      "first_seen": "2026-12-08",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "lead_id": "fb510436603a235e1cf2151c970b9fd48bb2765affa9c58a2833aa51a3f3d6fb",
+      "model": {
+        "evidence_status": "REVIEW_REQUIRED",
+        "rating_status": "REVIEW_REQUIRED",
+        "synthetic_shipment_only": true,
+        "verified_cash_recovered_cents": 0,
+        "verified_freight_error_cents": null
+      },
+      "origins": [
+        "UNIFIED"
+      ],
+      "publisher_host": "github.com",
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "source_document_ingested": false,
+      "source_kind": "UNCLASSIFIED_PUBLIC_DATASET_LEAD",
+      "source_url": "https://github.com/devkahuna/surchargesnap",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH"
+    },
+    {
+      "case_id": null,
+      "commercial_reuse_authorized": false,
+      "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
       "first_seen": "2026-12-06",
       "independent_ground_truth": false,
       "independent_payment_verified": false,
@@ -7209,7 +7259,7 @@
   ],
   "commercial_recovery_allowed": false,
   "customer_contacts_sent": 0,
-  "feed_sha256": "90198927311ccda4d2955da6f274472d9a52631fa89fd1a288e134299957743e",
+  "feed_sha256": "7de0fc1b246d0283581020fa2bd0226207e777765864edfb36f6a6ff333f371a",
   "feed_version": "1.1.0",
   "frozen_pack_fixture_sha256_not_original_docs": "6b64c433a0ff717fd0c1d80a0d64b377bc27c96c00d184e08716aa91470c23fa",
   "frozen_v1_historical_cases": 9,
@@ -7221,12 +7271,12 @@
   "pack_version": "1.0.0",
   "production_changes": 0,
   "schema_version": 1,
-  "selected_for_synthetic_proof_gate": 288,
-  "source_pointers_total": 288,
+  "selected_for_synthetic_proof_gate": 290,
+  "source_pointers_total": 290,
   "source_receipts": {
     "lab15_candidate_metadata_sha256": "d754f091a513831e6dc9809ca86f19268bb03506e062cd95f097d210ec7850a6",
     "lab15_evidence_metadata_sha256": "c8ec74fb502c6b8639fcfbeb6a3c071c8190e4c144dba145144053523e831565",
-    "unified_entries_sha256": "b09448869d959dec65d12d999910b0aa45737c47a227f8dac131a1451f558246"
+    "unified_entries_sha256": "7f276aed5ddfb6c9a4fad97320478ab71639460e25ec074b51b262d6f684e1f4"
   },
   "unsafe_or_unrepresentable_legacy_pointers_skipped": 16,
   "verified_recovered_cash_cents": 0
