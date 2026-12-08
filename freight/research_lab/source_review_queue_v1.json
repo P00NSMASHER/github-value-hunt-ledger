@@ -8,10 +8,10 @@
         "known_nyc_community_derivative_views_review_only": 0,
         "official_publisher_host_url_only": 0,
         "pinned_public_anchor_url_only": 2,
-        "third_party_path_topic_hints_only": 24,
+        "third_party_path_topic_hints_only": 25,
         "unclassified_third_party_catalogs_only": 185
       },
-      "catalog_source_associations": 211,
+      "catalog_source_associations": 212,
       "commercial_use_approved": false,
       "independent_benchmark_truth_cases_from_queue": 0,
       "missing_benchmark_evidence": [
@@ -160,7 +160,7 @@
       ],
       "ranked_for_manual_evidence_review": 8,
       "readiness": "URL_POINTERS_ONLY_NO_EVIDENCE_PROMOTION",
-      "unverified_candidates_after_url_screen": 211,
+      "unverified_candidates_after_url_screen": 212,
       "url_only_topic_exclusions_not_deleted": 0
     },
     "freightrecovery": {
@@ -490,9 +490,9 @@
         "official_publisher_host_url_only": 0,
         "pinned_public_anchor_url_only": 1,
         "third_party_path_topic_hints_only": 37,
-        "unclassified_third_party_catalogs_only": 153
+        "unclassified_third_party_catalogs_only": 154
       },
-      "catalog_source_associations": 191,
+      "catalog_source_associations": 192,
       "commercial_use_approved": false,
       "independent_benchmark_truth_cases_from_queue": 0,
       "missing_benchmark_evidence": [
@@ -641,7 +641,7 @@
       ],
       "ranked_for_manual_evidence_review": 8,
       "readiness": "URL_POINTERS_ONLY_NO_EVIDENCE_PROMOTION",
-      "unverified_candidates_after_url_screen": 191,
+      "unverified_candidates_after_url_screen": 192,
       "url_only_topic_exclusions_not_deleted": 0
     }
   },
@@ -649,12 +649,12 @@
   "independent_outcome_labels_promoted": 0,
   "max_review_candidates_per_engine": 8,
   "production_changes": 0,
-  "queue_sha256": "e4c2110c80d66fcc638f12cf725be092fd102da7c2160df154e50228d8e96033",
+  "queue_sha256": "7be98b4f968ae35c7bb2f34ed7741ce40373548b63c44f0829f75b8623ef78da",
   "ranking_scope_warning": "Public URL host and path rankings are not evidence of publisher authenticity, record relevance, source rights or accuracy.",
   "real_customer_cases_promoted": 0,
   "schema_version": 1,
   "scope": "PUBLIC_URL_REVIEW_ONLY_NEITHER_RIGHTS_NOR_TRUTH_APPROVED",
-  "source_ledger_entries_sha256": "7f276aed5ddfb6c9a4fad97320478ab71639460e25ec074b51b262d6f684e1f4",
-  "unique_public_source_references": 891,
+  "source_ledger_entries_sha256": "c1b829833c4b842862a51229e887dc31378659ec88fd8562d50c7e89bb4e22c4",
+  "unique_public_source_references": 893,
   "verified_recovered_cash_cents": 0
 }

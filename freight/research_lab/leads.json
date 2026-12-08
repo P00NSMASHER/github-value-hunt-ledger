@@ -2726,6 +2726,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "recoveryos"
+      ],
+      "first_seen": "2026-12-08",
+      "id": "2dc448fbeefbb84bf9e83f871c0ab6966a99b340f8ead047f775cb0ce87b6287",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/HebertFrangiotti/e-invoicing-payment-delays-research-proposal"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "permitplate"
       ],
       "first_seen": "2026-10-23",
@@ -8195,6 +8211,22 @@
       "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
       "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
       "url": "https://zenodo.org/records/18671175"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
+        "capturebrief"
+      ],
+      "first_seen": "2026-12-08",
+      "id": "980f747ec1956e5f3ebee00b4fcf75281c8e0fb360dca08b36ac5d18082f4cc7",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/Sapelo-AI/us-public-procurement-benchmarks"
     },
     {
       "commercial_reuse_authorized": false,
@@ -14265,6 +14297,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "7f276aed5ddfb6c9a4fad97320478ab71639460e25ec074b51b262d6f684e1f4",
+  "entries_sha256": "c1b829833c4b842862a51229e887dc31378659ec88fd8562d50c7e89bb4e22c4",
   "schema_version": 1
 }
