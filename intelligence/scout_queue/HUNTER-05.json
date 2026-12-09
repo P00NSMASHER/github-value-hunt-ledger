@@ -1,6 +1,6 @@
 {
   "api_metrics": {
-    "api_requests": 67,
+    "api_requests": 68,
     "known_revision_skips": 0,
     "rate_limit_sleeps": 0,
     "retries": 0,
@@ -15,11 +15,11 @@
       "default_branch": "main",
       "description": "\u26a1A CLI tool for code structural search, lint and rewriting. Written in Rust",
       "discovery_query": "typescript codemod",
-      "exact_revision": "1e9830c8d038e728d98a5675cf48ca1c4c569136",
-      "forks": 494,
+      "exact_revision": "4b77519beee4e10c4d1cce160c905f70604e0c45",
+      "forks": 535,
       "primary_language": "Rust",
       "published_license_spdx": "MIT",
-      "pushed_at": "2026-11-06T23:31:51Z",
+      "pushed_at": "2026-12-08T23:35:12Z",
       "repository": "ast-grep/ast-grep",
       "root_code_signals": [
         ".github",
@@ -27,8 +27,8 @@
         "pyproject.toml",
         "schemas"
       ],
-      "size_kb": 10978,
-      "stars": 16470,
+      "size_kb": 10849,
+      "stars": 17063,
       "status": "PRE_VERIFICATION_CANDIDATE",
       "topics": [
         "ast",
@@ -66,11 +66,11 @@
       "default_branch": "master",
       "description": "OWASP dep-scan is a next-generation security and risk audit tool based on known vulnerabilities, advisories, and license limitations for project dependencies. Both local repositories and container images are supported as the input, and the tool is ideal for integration.",
       "discovery_query": "dependency license audit",
-      "exact_revision": "19c44132b5d3433970e8f5623ed4b68278478c42",
-      "forks": 140,
+      "exact_revision": "2894c993ec9cc52b09f5d2aa68133b8a7e0569b4",
+      "forks": 154,
       "primary_language": "Python",
       "published_license_spdx": "MIT",
-      "pushed_at": "2026-11-06T02:32:04Z",
+      "pushed_at": "2026-12-07T21:28:09Z",
       "repository": "owasp-dep-scan/dep-scan",
       "root_code_signals": [
         ".github",
@@ -79,8 +79,8 @@
         "pyproject.toml",
         "test"
       ],
-      "size_kb": 22488,
-      "stars": 1329,
+      "size_kb": 43385,
+      "stars": 1482,
       "status": "PRE_VERIFICATION_CANDIDATE",
       "topics": [
         "compliance",
@@ -107,11 +107,11 @@
         "license_metadata": 5,
         "not_archived": 5,
         "root_code_signals": 11,
-        "stars": 12,
+        "stars": 13,
         "substantive_size": 4,
         "topics": 5
       },
-      "triage_score": 65,
+      "triage_score": 66,
       "url": "https://github.com/owasp-dep-scan/dep-scan"
     },
     {
@@ -167,18 +167,18 @@
       "default_branch": "master",
       "description": "\ud83c\udfa8 Vibe Design System - Official monday.com UI resources for application development in React.js",
       "discovery_query": "typescript codemod",
-      "exact_revision": "3b9e85b6bf473b8635fa7c8f70ebce745d2d2fa6",
-      "forks": 366,
+      "exact_revision": "73b89cf1461f34a13517ea0a7d043f8acf45a6dc",
+      "forks": 370,
       "primary_language": "TypeScript",
       "published_license_spdx": "UNKNOWN",
-      "pushed_at": "2026-11-05T23:47:18Z",
+      "pushed_at": "2026-12-08T11:35:13Z",
       "repository": "mondaycom/vibe",
       "root_code_signals": [
         ".github",
         "package.json"
       ],
-      "size_kb": 299133,
-      "stars": 693,
+      "size_kb": 306302,
+      "stars": 697,
       "status": "PRE_VERIFICATION_CANDIDATE",
       "topics": [
         "codemod",
@@ -221,11 +221,11 @@
       "default_branch": "trunk",
       "description": "TypeScript geospatial SDK: one protocol-neutral contract over GeoServices REST, OGC API, STAC, WMS/WMTS/WFS, and OData \u2014 MapLibre-first runtime, GIS widget-migration codemod, and a platform-free MCP server.",
       "discovery_query": "typescript codemod",
-      "exact_revision": "7346a0b9c8da5673b9b15a2e88f092476b97f993",
-      "forks": 1,
+      "exact_revision": "20ceeaa131bb8d8e3a144906ced7f7ac475104bc",
+      "forks": 2,
       "primary_language": "TypeScript",
       "published_license_spdx": "Apache-2.0",
-      "pushed_at": "2026-11-07T04:28:14Z",
+      "pushed_at": "2026-12-07T20:59:06Z",
       "repository": "honua-io/honua-sdk-js",
       "root_code_signals": [
         ".github",
@@ -234,8 +234,8 @@
         "src",
         "test"
       ],
-      "size_kb": 1795521,
-      "stars": 5,
+      "size_kb": 2008898,
+      "stars": 9,
       "status": "PRE_VERIFICATION_CANDIDATE",
       "topics": [
         "geojson",
@@ -263,11 +263,11 @@
         "license_metadata": 5,
         "not_archived": 5,
         "root_code_signals": 13,
-        "stars": 3,
+        "stars": 4,
         "substantive_size": 2,
         "topics": 5
       },
-      "triage_score": 53,
+      "triage_score": 54,
       "url": "https://github.com/honua-io/honua-sdk-js"
     },
     {
@@ -421,6 +421,7 @@
       "published_license_spdx": "MIT",
       "pushed_at": "2026-11-05T13:27:41Z",
       "repository": "sprintsynergyio/playwright-migrate",
+      "retained_unreviewed": true,
       "root_code_signals": [
         ".github",
         "package.json",
@@ -470,6 +471,7 @@
       "published_license_spdx": "MIT",
       "pushed_at": "2026-11-06T20:46:16Z",
       "repository": "SebHenn/dotnet-tia",
+      "retained_unreviewed": true,
       "root_code_signals": [
         ".github",
         "src",
@@ -750,11 +752,11 @@
       "default_branch": "main",
       "description": "Upgrade agent for TypeScript apps: when an API changes, Shim opens one tested pull request. First up: Vercel AI SDK 6 to 7",
       "discovery_query": "typescript codemod",
-      "exact_revision": "d524fe0eb0ddb01fc875b366f80950b4200c4f0b",
+      "exact_revision": "4ee3c6179c60d0a73e17c574578f70dfa8fb41c5",
       "forks": 0,
       "primary_language": "TypeScript",
       "published_license_spdx": "MIT",
-      "pushed_at": "2026-11-07T04:14:51Z",
+      "pushed_at": "2026-12-08T22:57:45Z",
       "repository": "JayanthMalladi/shim",
       "root_code_signals": [
         ".github",
@@ -762,7 +764,7 @@
         "src",
         "test"
       ],
-      "size_kb": 9564,
+      "size_kb": 9890,
       "stars": 1,
       "status": "PRE_VERIFICATION_CANDIDATE",
       "topics": [
@@ -804,7 +806,7 @@
   ],
   "catalogs": [],
   "evidence_gate": "Require exact source revision, license verification, measured baseline-versus-after engineer time, passing target-specific checks and working integration before recording time saved.",
-  "generated_at": "2026-11-07T04:55:01.651525+00:00",
+  "generated_at": "2026-12-09T00:55:54.072479+00:00",
   "mission": "Engineering time reduction: find technically inspectable GitHub code, codemods, test selection, reproducible builds and debugging automation applicable across active projects; target substantial measured reductions in engineering hours, not novelty scores.",
   "project": "engineering-acceleration",
   "risk_review": [],
