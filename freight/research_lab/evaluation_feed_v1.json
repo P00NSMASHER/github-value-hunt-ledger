@@ -179,6 +179,31 @@
       "case_id": null,
       "commercial_reuse_authorized": false,
       "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
+      "first_seen": "2026-12-09",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "lead_id": "0be206519f1cdf7e5e50c01703b23807ffee7a3e5a9e194860767a19106a1e41",
+      "model": {
+        "evidence_status": "REVIEW_REQUIRED",
+        "rating_status": "REVIEW_REQUIRED",
+        "synthetic_shipment_only": true,
+        "verified_cash_recovered_cents": 0,
+        "verified_freight_error_cents": null
+      },
+      "origins": [
+        "UNIFIED"
+      ],
+      "publisher_host": "github.com",
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "source_document_ingested": false,
+      "source_kind": "UNCLASSIFIED_PUBLIC_DATASET_LEAD",
+      "source_url": "https://github.com/BendiKarthikeya/GoComet",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH"
+    },
+    {
+      "case_id": null,
+      "commercial_reuse_authorized": false,
+      "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
       "first_seen": "2026-12-08",
       "independent_ground_truth": false,
       "independent_payment_verified": false,
@@ -7259,7 +7284,7 @@
   ],
   "commercial_recovery_allowed": false,
   "customer_contacts_sent": 0,
-  "feed_sha256": "7ddc3f5ff2188e79920295e5b40c7b19f9347b4f638858f55652a37c6ab2aeab",
+  "feed_sha256": "6598a963ea87b576290f0e0568579e7578d7803d4327517d295c761e0fae05ba",
   "feed_version": "1.1.0",
   "frozen_pack_fixture_sha256_not_original_docs": "6b64c433a0ff717fd0c1d80a0d64b377bc27c96c00d184e08716aa91470c23fa",
   "frozen_v1_historical_cases": 9,
@@ -7271,12 +7296,12 @@
   "pack_version": "1.0.0",
   "production_changes": 0,
   "schema_version": 1,
-  "selected_for_synthetic_proof_gate": 290,
-  "source_pointers_total": 290,
+  "selected_for_synthetic_proof_gate": 291,
+  "source_pointers_total": 291,
   "source_receipts": {
     "lab15_candidate_metadata_sha256": "d754f091a513831e6dc9809ca86f19268bb03506e062cd95f097d210ec7850a6",
     "lab15_evidence_metadata_sha256": "c8ec74fb502c6b8639fcfbeb6a3c071c8190e4c144dba145144053523e831565",
-    "unified_entries_sha256": "c1b829833c4b842862a51229e887dc31378659ec88fd8562d50c7e89bb4e22c4"
+    "unified_entries_sha256": "fc7fe072189816ce4132c80ddebeb27a844c59bbe2cd452ab37b324edffe6033"
   },
   "unsafe_or_unrepresentable_legacy_pointers_skipped": 16,
   "verified_recovered_cash_cents": 0

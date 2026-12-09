@@ -708,6 +708,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "freightrecovery"
+      ],
+      "first_seen": "2026-12-09",
+      "id": "0be206519f1cdf7e5e50c01703b23807ffee7a3e5a9e194860767a19106a1e41",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/BendiKarthikeya/GoComet"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "recoveryos"
       ],
       "first_seen": "2026-10-23",
@@ -6242,6 +6258,22 @@
       "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
       "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
       "url": "https://github.com/ab75173/sam-gov-mcp"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
+        "recoveryos"
+      ],
+      "first_seen": "2026-12-09",
+      "id": "6fd5c520e11398555269e3f1a39f483810b96fa520af134f99201f6991251047",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/walunjsahil33-hub/Accounts-Payable-AI-Employee-B1-"
     },
     {
       "commercial_reuse_authorized": false,
@@ -14297,6 +14329,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "c1b829833c4b842862a51229e887dc31378659ec88fd8562d50c7e89bb4e22c4",
+  "entries_sha256": "fc7fe072189816ce4132c80ddebeb27a844c59bbe2cd452ab37b324edffe6033",
   "schema_version": 1
 }
