@@ -10570,6 +10570,22 @@
       "engines": [
         "freightrecovery"
       ],
+      "first_seen": "2026-12-10",
+      "id": "c076b1e2e768f76f21906c7d79f94a36e4a878cbb566d01920ed1986bc6d2fbd",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/riveramm/freight-invoice-audit"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
+        "freightrecovery"
+      ],
       "first_seen": "2026-10-23",
       "id": "c0a7d77f68851f8a46324977c39d0144fbb921159683fb001a91cea80eb2a619",
       "independent_ground_truth": false,
@@ -14329,6 +14345,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "fc7fe072189816ce4132c80ddebeb27a844c59bbe2cd452ab37b324edffe6033",
+  "entries_sha256": "240ebe9e14ee2ea10c286e607e47a20a6e65daa9905432962f25c92e6a7b8e5f",
   "schema_version": 1
 }
