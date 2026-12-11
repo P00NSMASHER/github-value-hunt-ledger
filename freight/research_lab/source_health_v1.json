@@ -22,8 +22,8 @@
       "official_publisher_host_only": 33,
       "other_allowlisted_host_only": 6,
       "readiness": "UNVERIFIED_SOURCE_METADATA_ONLY",
-      "source_pointers": 286,
-      "third_party_catalog_host_only": 247,
+      "source_pointers": 289,
+      "third_party_catalog_host_only": 250,
       "usable_as_engine_ground_truth": false,
       "wrong_topic_url_heuristic_review_only": 0
     },
@@ -50,9 +50,9 @@
       "wrong_topic_url_heuristic_review_only": 0
     }
   },
-  "first_seen_in_last_seven_calendar_days": 13,
+  "first_seen_in_last_seven_calendar_days": 16,
   "independent_payment_verification_cases": 0,
-  "latest_first_seen": "2026-12-10",
+  "latest_first_seen": "2026-12-11",
   "limitations": [
     "Publisher host identity does not establish source authenticity, rights, relevance or ground truth.",
     "URL-only topic flags are screening heuristics, not verified classifications.",
@@ -63,7 +63,7 @@
   "publisher_host_counts": {
     "api.usaspending.gov": 1,
     "data.cityofnewyork.us": 36,
-    "github.com": 295,
+    "github.com": 297,
     "media.cadc.uscourts.gov": 1,
     "sam.gov": 1,
     "www.cbca.gov": 4,
@@ -75,13 +75,13 @@
     "www.sec.gov": 2,
     "www.stb.gov": 1,
     "www2.fmc.gov": 8,
-    "zenodo.org": 524
+    "zenodo.org": 525
   },
   "receipt_type": "UNVERIFIED_SOURCE_CANDIDATE_QUALITY_COUNTS",
   "schema_version": 1,
   "source_document_bytes_stored": 0,
-  "source_ledger_entries_sha256": "67cadcfe42a015f528e735e173ebc26ad5fd4d6c08bd506a1100f95d032d3bd8",
-  "unique_source_pointers": 897,
+  "source_ledger_entries_sha256": "2eea6707cf442fa258dd3f47c5e9413b1a37183ed30dec4663a57aaf8bc6ab93",
+  "unique_source_pointers": 900,
   "verified_original_document_benchmark_truth_cases": 0,
   "verified_recovered_cash_cents": 0
 }

@@ -5689,6 +5689,22 @@
       "engines": [
         "freightrecovery"
       ],
+      "first_seen": "2026-12-11",
+      "id": "6420d3a90ce1c94f18eb1c11b18e8840769ec6d1be6ef9a2c3786864577cc511",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "zenodo.org",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://zenodo.org/records/25059098"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
+        "freightrecovery"
+      ],
       "first_seen": "2026-10-23",
       "id": "64419ef76a90f7b687fbc0e291dab7926b6b17adec77cfe71ac67cdfa87b1a55",
       "independent_ground_truth": false,
@@ -7523,6 +7539,22 @@
       "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
       "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
       "url": "https://zenodo.org/records/17278515"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
+        "freightrecovery"
+      ],
+      "first_seen": "2026-12-11",
+      "id": "89a1127d1c8fb59367e66e7be68c6d34a90d85199ca4e42f6a7c348a3f93d824",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/hongngocphu2005-beep/freight-audit"
     },
     {
       "commercial_reuse_authorized": false,
@@ -11562,6 +11594,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "freightrecovery"
+      ],
+      "first_seen": "2026-12-11",
+      "id": "d107ffe9aba244e1966a1b3f1d2d77688e4acc86bb2d44b240f51d8b7e3baf67",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/jordanwardprograms/freight-invoice-audit-agent"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "recoveryos"
       ],
       "first_seen": "2026-10-23",
@@ -14361,6 +14409,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "67cadcfe42a015f528e735e173ebc26ad5fd4d6c08bd506a1100f95d032d3bd8",
+  "entries_sha256": "2eea6707cf442fa258dd3f47c5e9413b1a37183ed30dec4663a57aaf8bc6ab93",
   "schema_version": 1
 }
