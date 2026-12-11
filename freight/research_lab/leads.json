@@ -6169,6 +6169,22 @@
       "engines": [
         "freightrecovery"
       ],
+      "first_seen": "2026-12-10",
+      "id": "6dc0c47761c7a6146de3fbd02d35642e3d6881fbbab57b896a7cf0c60b4bb4b6",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/andretaki/carrier-invoice-leak-auditor"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
+        "freightrecovery"
+      ],
       "first_seen": "2026-10-24",
       "id": "6e654c9862e6c38b6a70627d33b5edc8c41c3e09e864fd9670f385f685a063bf",
       "independent_ground_truth": false,
@@ -14345,6 +14361,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "240ebe9e14ee2ea10c286e607e47a20a6e65daa9905432962f25c92e6a7b8e5f",
+  "entries_sha256": "67cadcfe42a015f528e735e173ebc26ad5fd4d6c08bd506a1100f95d032d3bd8",
   "schema_version": 1
 }

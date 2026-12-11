@@ -1,5 +1,5 @@
 {
-  "as_of_utc_date": "2026-12-10",
+  "as_of_utc_date": "2026-12-11",
   "buyer_opportunity_truth": false,
   "contract_award_window": [
     "2025-10-01",
@@ -19,12 +19,10 @@
   "new_paid_services": 0,
   "production_changes": 0,
   "publisher_detail_changed": 0,
-  "publisher_detail_error_codes": {
-    "PUBLISHER_UNAVAILABLE": 1
-  },
-  "publisher_detail_identity_amount_matched": 1,
+  "publisher_detail_error_codes": {},
+  "publisher_detail_identity_amount_matched": 2,
   "publisher_detail_lookup_attempted": 2,
-  "publisher_detail_unavailable": 1,
+  "publisher_detail_unavailable": 0,
   "publisher_host": "api.usaspending.gov",
   "publisher_readback_error_codes": {
     "HTTP_503": 2
@@ -37,7 +35,7 @@
   "publisher_readbacks_unavailable": 2,
   "publisher_source_anchor_id": "c95ab3d08065c413405b611483719c147a03d675d8d736ed2321a924f368421e",
   "realized_recovery_cents": 0,
-  "receipt_sha256": "1d10ae7ae27286a7b21aff3e278ddf9c8e349764e81aa1b612574299cf052174",
+  "receipt_sha256": "870efd511110f1b09d6887037cf4bbc78de038dd6071fd58e161d1d2cf4e76c2",
   "recipient_identifiers_stored": 0,
   "repeated_source_rows": 0,
   "sample_net_awarded_amount_minor": 47293190361655,
