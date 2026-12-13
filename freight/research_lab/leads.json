@@ -12827,6 +12827,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "recoveryos"
+      ],
+      "first_seen": "2026-12-13",
+      "id": "e652a6ada4b6063de16e3c20cf537150001973632f773d752b7a9e0732a6557d",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/BeanColby44/Invoice-Workbench"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "freightrecovery"
       ],
       "first_seen": "2026-10-27",
@@ -14409,6 +14425,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "2eea6707cf442fa258dd3f47c5e9413b1a37183ed30dec4663a57aaf8bc6ab93",
+  "entries_sha256": "684f69a0af4d941d2fadb6dd2e7bc2d5ef238f3c7b6129ad743d742324f81dc8",
   "schema_version": 1
 }
