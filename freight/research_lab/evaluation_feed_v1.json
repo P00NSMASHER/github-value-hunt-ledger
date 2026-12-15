@@ -179,6 +179,31 @@
       "case_id": null,
       "commercial_reuse_authorized": false,
       "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
+      "first_seen": "2026-12-15",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "lead_id": "28483b86f070a3c5ed188d587032306d57f3612c06a8855cfaca97beadb20c76",
+      "model": {
+        "evidence_status": "REVIEW_REQUIRED",
+        "rating_status": "REVIEW_REQUIRED",
+        "synthetic_shipment_only": true,
+        "verified_cash_recovered_cents": 0,
+        "verified_freight_error_cents": null
+      },
+      "origins": [
+        "UNIFIED"
+      ],
+      "publisher_host": "github.com",
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "source_document_ingested": false,
+      "source_kind": "UNCLASSIFIED_PUBLIC_DATASET_LEAD",
+      "source_url": "https://github.com/samyama-ai/freight-audit-kg",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH"
+    },
+    {
+      "case_id": null,
+      "commercial_reuse_authorized": false,
+      "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
       "first_seen": "2026-12-11",
       "independent_ground_truth": false,
       "independent_payment_verified": false,
@@ -7409,7 +7434,7 @@
   ],
   "commercial_recovery_allowed": false,
   "customer_contacts_sent": 0,
-  "feed_sha256": "68b5d7ec182460445e8ea5bfd638bbff8b5d4cf3bfa46f811be35d379d9c9ca7",
+  "feed_sha256": "7c1a189dbe776d4eaf4d3803f12fd4cd3a69d526fb4d9fc431394662058fd069",
   "feed_version": "1.1.0",
   "frozen_pack_fixture_sha256_not_original_docs": "6b64c433a0ff717fd0c1d80a0d64b377bc27c96c00d184e08716aa91470c23fa",
   "frozen_v1_historical_cases": 9,
@@ -7421,12 +7446,12 @@
   "pack_version": "1.0.0",
   "production_changes": 0,
   "schema_version": 1,
-  "selected_for_synthetic_proof_gate": 296,
-  "source_pointers_total": 296,
+  "selected_for_synthetic_proof_gate": 297,
+  "source_pointers_total": 297,
   "source_receipts": {
     "lab15_candidate_metadata_sha256": "d754f091a513831e6dc9809ca86f19268bb03506e062cd95f097d210ec7850a6",
     "lab15_evidence_metadata_sha256": "c8ec74fb502c6b8639fcfbeb6a3c071c8190e4c144dba145144053523e831565",
-    "unified_entries_sha256": "7755a9a4cb396a9f9ca70e27bf060fb399b83ddeba91206c693a8f5669240265"
+    "unified_entries_sha256": "32ac51eabef86cb15f70f0730ae80e8ad2c0ce74cf871f2f438523f522853369"
   },
   "unsafe_or_unrepresentable_legacy_pointers_skipped": 16,
   "verified_recovered_cash_cents": 0

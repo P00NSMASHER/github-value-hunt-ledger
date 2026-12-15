@@ -2632,6 +2632,22 @@
       "engines": [
         "freightrecovery"
       ],
+      "first_seen": "2026-12-15",
+      "id": "28483b86f070a3c5ed188d587032306d57f3612c06a8855cfaca97beadb20c76",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/samyama-ai/freight-audit-kg"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
+        "freightrecovery"
+      ],
       "first_seen": "2026-10-23",
       "id": "285ad895b6783b1cb0c1331a51a8c7da169b38b78f9482eebc07a2dc43f4f631",
       "independent_ground_truth": false,
@@ -14441,6 +14457,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "7755a9a4cb396a9f9ca70e27bf060fb399b83ddeba91206c693a8f5669240265",
+  "entries_sha256": "32ac51eabef86cb15f70f0730ae80e8ad2c0ce74cf871f2f438523f522853369",
   "schema_version": 1
 }
