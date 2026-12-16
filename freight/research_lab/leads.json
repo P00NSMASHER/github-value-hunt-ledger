@@ -6391,6 +6391,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "freightrecovery"
+      ],
+      "first_seen": "2026-12-16",
+      "id": "7289477066efffc734a342c5dac468b77e44ced616dc15f1cef3946acb29d5c4",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/egirtle/freight-exception-agent"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "permitplate"
       ],
       "first_seen": "2026-10-23",
@@ -14457,6 +14473,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "32ac51eabef86cb15f70f0730ae80e8ad2c0ce74cf871f2f438523f522853369",
+  "entries_sha256": "dcafd78e53b3c7ee362260d1bf63929ea86dc584b0e89a684538ecb41a896de4",
   "schema_version": 1
 }
