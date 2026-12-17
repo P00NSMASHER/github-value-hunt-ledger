@@ -1,5 +1,5 @@
 {
-  "as_of_utc_date": "2026-12-16",
+  "as_of_utc_date": "2026-12-17",
   "commercial_recovery_allowed": false,
   "cross_engine_shared_pointers": 8,
   "customer_communication_actions": 0,
@@ -11,8 +11,8 @@
       "official_publisher_host_only": 2,
       "other_allowlisted_host_only": 0,
       "readiness": "UNVERIFIED_SOURCE_METADATA_ONLY",
-      "source_pointers": 213,
-      "third_party_catalog_host_only": 211,
+      "source_pointers": 214,
+      "third_party_catalog_host_only": 212,
       "usable_as_engine_ground_truth": false,
       "wrong_topic_url_heuristic_review_only": 0
     },
@@ -50,9 +50,9 @@
       "wrong_topic_url_heuristic_review_only": 0
     }
   },
-  "first_seen_in_last_seven_calendar_days": 9,
+  "first_seen_in_last_seven_calendar_days": 8,
   "independent_payment_verification_cases": 0,
-  "latest_first_seen": "2026-12-16",
+  "latest_first_seen": "2026-12-17",
   "limitations": [
     "Publisher host identity does not establish source authenticity, rights, relevance or ground truth.",
     "URL-only topic flags are screening heuristics, not verified classifications.",
@@ -75,13 +75,13 @@
     "www.sec.gov": 2,
     "www.stb.gov": 1,
     "www2.fmc.gov": 8,
-    "zenodo.org": 525
+    "zenodo.org": 526
   },
   "receipt_type": "UNVERIFIED_SOURCE_CANDIDATE_QUALITY_COUNTS",
   "schema_version": 1,
   "source_document_bytes_stored": 0,
-  "source_ledger_entries_sha256": "dcafd78e53b3c7ee362260d1bf63929ea86dc584b0e89a684538ecb41a896de4",
-  "unique_source_pointers": 904,
+  "source_ledger_entries_sha256": "35f654b92f16b0e012bb8141e25190cbaaa75931f9804acbabdc4582f4b1fe50",
+  "unique_source_pointers": 905,
   "verified_original_document_benchmark_truth_cases": 0,
   "verified_recovered_cash_cents": 0
 }
