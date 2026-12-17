@@ -7658,6 +7658,22 @@
       "engines": [
         "recoveryos"
       ],
+      "first_seen": "2026-12-17",
+      "id": "8d86ff268778835a89d683ffa28b21886ef905ffa0b887d37a76fb3158ccf939",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/sairam1099-hyd/VendorMemory-AI"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
+        "recoveryos"
+      ],
       "first_seen": "2026-10-23",
       "id": "8dcae098c7691c8803a0e6d2d3eb114a056c1d9fa1954f742b0c921038a32b18",
       "independent_ground_truth": false,
@@ -14489,6 +14505,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "35f654b92f16b0e012bb8141e25190cbaaa75931f9804acbabdc4582f4b1fe50",
+  "entries_sha256": "fa9072570202f09357abd6c6a43d0ee70bb454cd1cca611eb488bde58366da92",
   "schema_version": 1
 }
