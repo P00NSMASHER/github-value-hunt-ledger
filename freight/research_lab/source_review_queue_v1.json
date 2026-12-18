@@ -9,9 +9,9 @@
         "official_publisher_host_url_only": 0,
         "pinned_public_anchor_url_only": 2,
         "third_party_path_topic_hints_only": 26,
-        "unclassified_third_party_catalogs_only": 186
+        "unclassified_third_party_catalogs_only": 187
       },
-      "catalog_source_associations": 214,
+      "catalog_source_associations": 215,
       "commercial_use_approved": false,
       "independent_benchmark_truth_cases_from_queue": 0,
       "missing_benchmark_evidence": [
@@ -160,7 +160,7 @@
       ],
       "ranked_for_manual_evidence_review": 8,
       "readiness": "URL_POINTERS_ONLY_NO_EVIDENCE_PROMOTION",
-      "unverified_candidates_after_url_screen": 214,
+      "unverified_candidates_after_url_screen": 215,
       "url_only_topic_exclusions_not_deleted": 0
     },
     "freightrecovery": {
@@ -330,9 +330,9 @@
         "official_publisher_host_url_only": 29,
         "pinned_public_anchor_url_only": 3,
         "third_party_path_topic_hints_only": 17,
-        "unclassified_third_party_catalogs_only": 147
+        "unclassified_third_party_catalogs_only": 148
       },
-      "catalog_source_associations": 214,
+      "catalog_source_associations": 215,
       "commercial_use_approved": false,
       "independent_benchmark_truth_cases_from_queue": 0,
       "missing_benchmark_evidence": [
@@ -481,7 +481,7 @@
       ],
       "ranked_for_manual_evidence_review": 8,
       "readiness": "URL_POINTERS_ONLY_NO_EVIDENCE_PROMOTION",
-      "unverified_candidates_after_url_screen": 196,
+      "unverified_candidates_after_url_screen": 197,
       "url_only_topic_exclusions_not_deleted": 18
     },
     "recoveryos": {
@@ -649,12 +649,12 @@
   "independent_outcome_labels_promoted": 0,
   "max_review_candidates_per_engine": 8,
   "production_changes": 0,
-  "queue_sha256": "ab57c21852ddd75ad9ee901d1effde1198ab28dd34ff563e42fe23c1f84c1083",
+  "queue_sha256": "02ce6917c73dbe16bd894026b3d7b05be0d305f1648ed130223e01b292badcb5",
   "ranking_scope_warning": "Public URL host and path rankings are not evidence of publisher authenticity, record relevance, source rights or accuracy.",
   "real_customer_cases_promoted": 0,
   "schema_version": 1,
   "scope": "PUBLIC_URL_REVIEW_ONLY_NEITHER_RIGHTS_NOR_TRUTH_APPROVED",
-  "source_ledger_entries_sha256": "fa9072570202f09357abd6c6a43d0ee70bb454cd1cca611eb488bde58366da92",
-  "unique_public_source_references": 906,
+  "source_ledger_entries_sha256": "b744fb1eff2e2bba68a4da156b6f540fde045fbfb232f08a2a755ef2727f931b",
+  "unique_public_source_references": 908,
   "verified_recovered_cash_cents": 0
 }
