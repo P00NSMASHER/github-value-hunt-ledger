@@ -14091,6 +14091,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "freightrecovery"
+      ],
+      "first_seen": "2026-12-19",
+      "id": "f7ff72f5a3c881b3f72ba29e946f15aa8edb48ab5ea0c78b5f44a7ad47d496c9",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/sam-maryland/dockaudit"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "capturebrief"
       ],
       "first_seen": "2026-11-01",
@@ -14537,6 +14553,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "b744fb1eff2e2bba68a4da156b6f540fde045fbfb232f08a2a755ef2727f931b",
+  "entries_sha256": "eab8b05eb01f0a8c2ec76c1785bc5ddacf467ddbd2e198d6dde7b5fbce584be9",
   "schema_version": 1
 }
