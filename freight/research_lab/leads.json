@@ -1508,6 +1508,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "freightrecovery"
+      ],
+      "first_seen": "2026-12-19",
+      "id": "19dc09edbeca7c1324639b01f41dd82cb7642d34759dc7b4266b489217413bce",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/qordjr2037-ctrl/freight-invoice-audit-mcp"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "recoveryos"
       ],
       "first_seen": "2026-10-23",
@@ -14553,6 +14569,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "eab8b05eb01f0a8c2ec76c1785bc5ddacf467ddbd2e198d6dde7b5fbce584be9",
+  "entries_sha256": "49730aabb70e247c1f6253b0c60adf2fe4b3765280f8e09bda5bd43f734a6594",
   "schema_version": 1
 }

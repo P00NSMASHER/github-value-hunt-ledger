@@ -182,6 +182,31 @@
       "first_seen": "2026-12-19",
       "independent_ground_truth": false,
       "independent_payment_verified": false,
+      "lead_id": "19dc09edbeca7c1324639b01f41dd82cb7642d34759dc7b4266b489217413bce",
+      "model": {
+        "evidence_status": "REVIEW_REQUIRED",
+        "rating_status": "REVIEW_REQUIRED",
+        "synthetic_shipment_only": true,
+        "verified_cash_recovered_cents": 0,
+        "verified_freight_error_cents": null
+      },
+      "origins": [
+        "UNIFIED"
+      ],
+      "publisher_host": "github.com",
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "source_document_ingested": false,
+      "source_kind": "UNCLASSIFIED_PUBLIC_DATASET_LEAD",
+      "source_url": "https://github.com/qordjr2037-ctrl/freight-invoice-audit-mcp",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH"
+    },
+    {
+      "case_id": null,
+      "commercial_reuse_authorized": false,
+      "evaluation_state": "SOURCE_POINTER_WITH_SYNTHETIC_PROOF_GATE_ONLY",
+      "first_seen": "2026-12-19",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
       "lead_id": "f7ff72f5a3c881b3f72ba29e946f15aa8edb48ab5ea0c78b5f44a7ad47d496c9",
       "model": {
         "evidence_status": "REVIEW_REQUIRED",
@@ -7484,7 +7509,7 @@
   ],
   "commercial_recovery_allowed": false,
   "customer_contacts_sent": 0,
-  "feed_sha256": "8d1dc9b960160af06922517e036af2fd9dfa7f591c67a97aadd87d4187a32ee6",
+  "feed_sha256": "dca166df144ae799a086503d738f6045c6da970bcfc2d732b953ae687803b104",
   "feed_version": "1.1.0",
   "frozen_pack_fixture_sha256_not_original_docs": "6b64c433a0ff717fd0c1d80a0d64b377bc27c96c00d184e08716aa91470c23fa",
   "frozen_v1_historical_cases": 9,
@@ -7496,12 +7521,12 @@
   "pack_version": "1.0.0",
   "production_changes": 0,
   "schema_version": 1,
-  "selected_for_synthetic_proof_gate": 299,
-  "source_pointers_total": 299,
+  "selected_for_synthetic_proof_gate": 300,
+  "source_pointers_total": 300,
   "source_receipts": {
     "lab15_candidate_metadata_sha256": "d754f091a513831e6dc9809ca86f19268bb03506e062cd95f097d210ec7850a6",
     "lab15_evidence_metadata_sha256": "c8ec74fb502c6b8639fcfbeb6a3c071c8190e4c144dba145144053523e831565",
-    "unified_entries_sha256": "eab8b05eb01f0a8c2ec76c1785bc5ddacf467ddbd2e198d6dde7b5fbce584be9"
+    "unified_entries_sha256": "49730aabb70e247c1f6253b0c60adf2fe4b3765280f8e09bda5bd43f734a6594"
   },
   "unsafe_or_unrepresentable_legacy_pointers_skipped": 16,
   "verified_recovered_cash_cents": 0
