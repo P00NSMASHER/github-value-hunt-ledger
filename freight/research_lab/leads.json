@@ -7400,6 +7400,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "capturebrief"
+      ],
+      "first_seen": "2026-12-20",
+      "id": "85ea68b43ab074756695a033886b6211467f9becbe2e986d9c21eff80fcdb56e",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/ranajahanzaib/federal-contract-bid-intel"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "freightrecovery"
       ],
       "first_seen": "2026-10-24",
@@ -14569,6 +14585,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "49730aabb70e247c1f6253b0c60adf2fe4b3765280f8e09bda5bd43f734a6594",
+  "entries_sha256": "02ed6dd36486751fd6f58db9507e4f7d71a35d8ebabe1596b13a3ea8de2041ef",
   "schema_version": 1
 }
