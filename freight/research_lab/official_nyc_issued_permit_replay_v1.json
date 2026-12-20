@@ -1,5 +1,5 @@
 {
-  "as_of_utc_date": "2026-12-19",
+  "as_of_utc_date": "2026-12-20",
   "buyer_opportunity_ground_truth": false,
   "external_customer_contacts": 0,
   "independent_issuance_outcome_labels": 0,
@@ -20,16 +20,18 @@
   "readback_exact_match": 3,
   "readback_missing": 0,
   "readback_unavailable": 0,
-  "receipt_sha256": "3c1310596082efc457b8322c1f329a587f02041ec6656db3598e5c54921a66bb",
-  "sample_canonical_sha256": "c8d2f7b2a9155f39dbae9dc1fa00ab9f3a46e717eb4f7e034161ec9af8f9fbff",
+  "receipt_sha256": "bab5a35f0a1c39b60f14cbb0caaada198253f8ead10a3724638246dc557d1be2",
+  "sample_canonical_sha256": "21841c31974eabb167732e25e21006b35e702279c78cfdda6d312fd135ce6f82",
   "sample_count": 20,
   "sample_original_rows_stored": 0,
-  "sample_repeated_source_rows": 0,
-  "sample_unique_source_identities": 20,
+  "sample_repeated_source_rows": 1,
+  "sample_unique_source_identities": 19,
   "schema_version": 1,
   "scope": "ORIGINAL_NYC_PERMIT_SOURCE_READBACK_NOT_INDEPENDENT_OUTCOME",
-  "source_errors": [],
+  "source_errors": [
+    "DUPLICATE_SOURCE_IDENTITIES"
+  ],
   "source_specific_commercial_license_verified": false,
-  "status": "PUBLISHER_REPLAY_OK",
+  "status": "PUBLISHER_REPLAY_DEGRADED",
   "user_commercial_reuse_attestation": "OWNER_ATTESTED_NOT_SOURCE_VERIFIED"
 }
