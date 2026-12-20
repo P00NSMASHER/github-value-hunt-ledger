@@ -8488,6 +8488,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "recoveryos"
+      ],
+      "first_seen": "2026-12-20",
+      "id": "991d3ced4d84a3408c7957574a54c30a668a7f4261269496d7c00454b2b1b119",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/chathurya03-tech/PayGuard"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "capturebrief"
       ],
       "first_seen": "2026-11-01",
@@ -14585,6 +14601,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "02ed6dd36486751fd6f58db9507e4f7d71a35d8ebabe1596b13a3ea8de2041ef",
+  "entries_sha256": "9c3919a206cb5b7f1bbd7065a0ca65aefdfde671fb83fb5e652f124269949c59",
   "schema_version": 1
 }
