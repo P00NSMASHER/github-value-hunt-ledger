@@ -1,5 +1,5 @@
 {
-  "as_of_utc_date": "2026-12-20",
+  "as_of_utc_date": "2026-12-21",
   "commercial_recovery_allowed": false,
   "customer_contact_actions": 0,
   "engines": {
@@ -649,7 +649,7 @@
   "independent_outcome_labels_promoted": 0,
   "max_review_candidates_per_engine": 8,
   "production_changes": 0,
-  "queue_sha256": "27236f4d3479d34c40d7e1921e35449a45ac97d979c03856f3b288b4739d21eb",
+  "queue_sha256": "4d813bd7f22501790fbd970ed983ef3a9aa6a04076916f2e389a837bc14b4494",
   "ranking_scope_warning": "Public URL host and path rankings are not evidence of publisher authenticity, record relevance, source rights or accuracy.",
   "real_customer_cases_promoted": 0,
   "schema_version": 1,
