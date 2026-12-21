@@ -260,6 +260,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "freightrecovery"
+      ],
+      "first_seen": "2026-12-21",
+      "id": "04c88a1cc5d11cae68cba7d939f40a77347bc5e77ae8537eb544fe2f499990b1",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/ehi58/freight-import-tracker"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "capturebrief"
       ],
       "first_seen": "2026-10-23",
@@ -14601,6 +14617,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "9c3919a206cb5b7f1bbd7065a0ca65aefdfde671fb83fb5e652f124269949c59",
+  "entries_sha256": "96ca8228c2ae1f3db193dcd20e339474c14b99d1afe52dbd4220b8e69fd88d14",
   "schema_version": 1
 }
