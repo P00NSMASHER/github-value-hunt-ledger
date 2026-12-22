@@ -1,6 +1,6 @@
 {
   "api_metrics": {
-    "api_requests": 5,
+    "api_requests": 9,
     "known_revision_skips": 0,
     "rate_limit_sleeps": 0,
     "retries": 0,
@@ -8,11 +8,119 @@
     "root_cache_hits": 0
   },
   "authority": "PRE_VERIFICATION_DISCOVERY_ONLY",
-  "candidate_count": 0,
-  "candidates": [],
+  "candidate_count": 2,
+  "candidates": [
+    {
+      "archived": false,
+      "default_branch": "main",
+      "description": "Adaptive AI learning system: turn a PDF, video, lecture or topic into flashcards, lessons and quizzes, with FSRS-6 spaced repetition and an AI tutor that teaches to your weak spots. Web (PWA), Windows, Android and Wear OS; iOS in development. Proprietary, not open source. All rights reserved.",
+      "discovery_query": "adaptive learning quiz spaced repetition open source",
+      "exact_revision": "8703bf6ff62521c4ba458e9880976b30f837ab9f",
+      "forks": 0,
+      "primary_language": "TypeScript",
+      "published_license_spdx": "NOASSERTION",
+      "pushed_at": "2026-12-22T00:06:37Z",
+      "repository": "shipking-ai/BonaMind",
+      "root_code_signals": [
+        ".github",
+        "package.json"
+      ],
+      "size_kb": 145345,
+      "stars": 2,
+      "status": "PRE_VERIFICATION_CANDIDATE",
+      "topics": [
+        "ai",
+        "ai-tutor",
+        "android",
+        "capacitor",
+        "education",
+        "expo",
+        "flashcards",
+        "fsrs",
+        "learning",
+        "pwa",
+        "quiz",
+        "react",
+        "react-native",
+        "spaced-repetition",
+        "stripe",
+        "supabase",
+        "tauri",
+        "typescript",
+        "wear-os",
+        "windows"
+      ],
+      "triage_components": {
+        "activity": 15,
+        "description": 4,
+        "forks": 0,
+        "license_metadata": 5,
+        "not_archived": 5,
+        "root_code_signals": 4,
+        "stars": 2,
+        "substantive_size": 4,
+        "topics": 5
+      },
+      "triage_score": 44,
+      "url": "https://github.com/shipking-ai/BonaMind"
+    },
+    {
+      "archived": false,
+      "default_branch": "master",
+      "description": "An interactive TOEIC learning platform featuring comprehensive lessons, animated grammar visualizations, extensive question banks, spaced repetition, full-length mock exams, and persistent learning analytics.",
+      "discovery_query": "mastery learning question bank javascript",
+      "exact_revision": "934a0c70468b8109961c189ef111d5435c1603c4",
+      "forks": 0,
+      "primary_language": "TypeScript",
+      "published_license_spdx": "UNKNOWN",
+      "pushed_at": "2026-12-21T20:21:47Z",
+      "repository": "TronkIshere/TOEIC-Mastery",
+      "root_code_signals": [
+        ".github",
+        "package.json",
+        "src"
+      ],
+      "size_kb": 477233,
+      "stars": 0,
+      "status": "PRE_VERIFICATION_CANDIDATE",
+      "topics": [
+        "e-learning",
+        "edtech",
+        "english-learning",
+        "exam-preparation",
+        "github-pages",
+        "grammar",
+        "indexeddb",
+        "interactive-learning",
+        "javascript",
+        "learning-analytics",
+        "react",
+        "self-study",
+        "spaced-repetition",
+        "tailwindcss",
+        "toeic",
+        "typescript",
+        "vite",
+        "vocabulary"
+      ],
+      "triage_components": {
+        "activity": 15,
+        "description": 4,
+        "forks": 0,
+        "license_metadata": 1,
+        "not_archived": 5,
+        "root_code_signals": 7,
+        "stars": 0,
+        "substantive_size": 4,
+        "topics": 5
+      },
+      "triage_score": 41,
+      "url": "https://github.com/TronkIshere/TOEIC-Mastery"
+    }
+  ],
   "catalogs": [],
   "evidence_gate": null,
-  "generated_at": "2026-11-05T03:01:37.591532+00:00",
+  "generated_at": "2026-12-22T09:34:32.457525+00:00",
   "mission": "ABVM standards-aligned Grade-2 practice, formative assessment, misconception feedback and evidence-based progression",
   "project": "abvm",
   "risk_review": [],
@@ -22,7 +130,7 @@
   "search_diagnostics": [
     {
       "query": "adaptive learning quiz spaced repetition open source",
-      "returned": 0
+      "returned": 1
     },
     {
       "query": "formative assessment distractor feedback education",
@@ -34,7 +142,7 @@
     },
     {
       "query": "mastery learning question bank javascript",
-      "returned": 0
+      "returned": 1
     }
   ],
   "search_queries": [
