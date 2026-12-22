@@ -8792,6 +8792,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "recoveryos"
+      ],
+      "first_seen": "2026-12-22",
+      "id": "9ca89cfac2c6fd0406e58cd58e5ea579ab8800e269934f949bb3c977de839899",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/10haseeb/Automated-AP-Dashboard"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "capturebrief"
       ],
       "first_seen": "2026-10-23",
@@ -14665,6 +14681,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "52e20e2a43f5223e67acb5a01cf63eb553545fed72cdd07ab3ba781f9dea56b1",
+  "entries_sha256": "62132abd51a9f7513246dfd91a61c67b34a4e7cecf056d6781ffd6a40308d6bd",
   "schema_version": 1
 }
