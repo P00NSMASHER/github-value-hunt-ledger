@@ -11,8 +11,8 @@
       "official_publisher_host_only": 2,
       "other_allowlisted_host_only": 0,
       "readiness": "UNVERIFIED_SOURCE_METADATA_ONLY",
-      "source_pointers": 217,
-      "third_party_catalog_host_only": 215,
+      "source_pointers": 218,
+      "third_party_catalog_host_only": 216,
       "usable_as_engine_ground_truth": false,
       "wrong_topic_url_heuristic_review_only": 0
     },
@@ -44,15 +44,15 @@
       "official_publisher_host_only": 1,
       "other_allowlisted_host_only": 0,
       "readiness": "UNVERIFIED_SOURCE_METADATA_ONLY",
-      "source_pointers": 196,
-      "third_party_catalog_host_only": 195,
+      "source_pointers": 197,
+      "third_party_catalog_host_only": 196,
       "usable_as_engine_ground_truth": false,
       "wrong_topic_url_heuristic_review_only": 0
     }
   },
-  "first_seen_in_last_seven_calendar_days": 11,
+  "first_seen_in_last_seven_calendar_days": 13,
   "independent_payment_verification_cases": 0,
-  "latest_first_seen": "2026-12-21",
+  "latest_first_seen": "2026-12-22",
   "limitations": [
     "Publisher host identity does not establish source authenticity, rights, relevance or ground truth.",
     "URL-only topic flags are screening heuristics, not verified classifications.",
@@ -63,7 +63,7 @@
   "publisher_host_counts": {
     "api.usaspending.gov": 1,
     "data.cityofnewyork.us": 36,
-    "github.com": 309,
+    "github.com": 310,
     "media.cadc.uscourts.gov": 1,
     "sam.gov": 1,
     "www.cbca.gov": 4,
@@ -75,13 +75,13 @@
     "www.sec.gov": 2,
     "www.stb.gov": 1,
     "www2.fmc.gov": 8,
-    "zenodo.org": 527
+    "zenodo.org": 528
   },
   "receipt_type": "UNVERIFIED_SOURCE_CANDIDATE_QUALITY_COUNTS",
   "schema_version": 1,
   "source_document_bytes_stored": 0,
-  "source_ledger_entries_sha256": "552bb19eaf21d24b4ebbefc3ad23164b6ca490b137484b7b201bcd8aeb8acde2",
-  "unique_source_pointers": 914,
+  "source_ledger_entries_sha256": "52e20e2a43f5223e67acb5a01cf63eb553545fed72cdd07ab3ba781f9dea56b1",
+  "unique_source_pointers": 916,
   "verified_original_document_benchmark_truth_cases": 0,
   "verified_recovered_cash_cents": 0
 }
