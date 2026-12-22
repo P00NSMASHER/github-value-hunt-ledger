@@ -1,5 +1,5 @@
 {
-  "as_of_utc_date": "2026-12-21",
+  "as_of_utc_date": "2026-12-22",
   "buyer_opportunity_ground_truth": false,
   "external_customer_contacts": 0,
   "independent_issuance_outcome_labels": 0,
@@ -20,8 +20,8 @@
   "readback_exact_match": 3,
   "readback_missing": 0,
   "readback_unavailable": 0,
-  "receipt_sha256": "2f5b72aed978fccef592c80aa3ddd5bd3d50f1d84b3730ddff01169729afd65d",
-  "sample_canonical_sha256": "21841c31974eabb167732e25e21006b35e702279c78cfdda6d312fd135ce6f82",
+  "receipt_sha256": "97c27b6bf68776796535f0b6e89271352f9e6d9f621c9b724427f9bc4d1562a5",
+  "sample_canonical_sha256": "7d8ae4b8309e3b1dab4c6ce9c898332f7060702f0bb97db70f8fae6316abd506",
   "sample_count": 20,
   "sample_original_rows_stored": 0,
   "sample_repeated_source_rows": 1,

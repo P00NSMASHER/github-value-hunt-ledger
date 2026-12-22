@@ -10440,6 +10440,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "capturebrief"
+      ],
+      "first_seen": "2026-12-21",
+      "id": "b9c683fd6f7e990e10cfe7ceb6245693c3310452c200e423c788902c794d84ab",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/cresl1/gov-contracts-mcp"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "freightrecovery"
       ],
       "first_seen": "2026-10-23",
@@ -14617,6 +14633,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "96ca8228c2ae1f3db193dcd20e339474c14b99d1afe52dbd4220b8e69fd88d14",
+  "entries_sha256": "552bb19eaf21d24b4ebbefc3ad23164b6ca490b137484b7b201bcd8aeb8acde2",
   "schema_version": 1
 }
