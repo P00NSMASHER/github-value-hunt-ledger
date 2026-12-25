@@ -108,9 +108,9 @@
     "Conflicting claim figures in B-146511 must remain explicit, not silently averaged or normalized."
   ],
   "multi_shipment_aggregate_cases": 1,
-  "observed_at_utc_date": "2026-12-24",
+  "observed_at_utc_date": "2026-12-25",
   "production_engine_changes": 0,
-  "receipt_sha256": "23ff8cbf22f77ada0c4a725703c06e18a82557fb0569e0a7699227804293a9f1",
+  "receipt_sha256": "062b23a3e538d9fea0f41e1894d1c4d762361e969476acca7c18a93c8ca68bf0",
   "schema_version": 1,
   "scope": "GAO_HISTORICAL_DECISION_LEVEL_NUMERIC_EVIDENCE_NOT_CUSTOMER_INVOICE_TRUTH",
   "source_fixture_authored_sha256_not_publisher_bytes": "590e52cd1a0f0c50d75a76cc74b293f823a0a1d321d29cdb5e086c165a36a06f",

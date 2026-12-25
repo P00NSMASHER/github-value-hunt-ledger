@@ -1,6 +1,6 @@
 {
   "anchor_set_sha256": "0d7a1f4c0a2ea605e74eddda92e4936ffad3fad2d3dc7e8d5cd31649314fde72",
-  "as_of_utc_date": "2026-12-24",
+  "as_of_utc_date": "2026-12-25",
   "commercial_reuse_approved": false,
   "customer_contact_actions": 0,
   "full_public_responses_fingerprinted": 3,
@@ -135,9 +135,9 @@
     },
     {
       "benchmark_ready": false,
-      "bytes_hashed": 59258,
+      "bytes_hashed": 59256,
       "commercial_reuse_approved": false,
-      "content_sha256": "017510ab337342f24117bf263722529985c76ad30c340ac4fc83b36acf5c9a6d",
+      "content_sha256": "bcc90b9d5222103cc9a440a7125fc6ac33aef6b2a4f31fa72b9421ea916329b3",
       "engine": "capturebrief",
       "first_seen": "2026-10-22",
       "head_http_status": 200,
@@ -187,7 +187,7 @@
   },
   "production_changes": 0,
   "publisher_http_responses_observed": 3,
-  "receipt_sha256": "5939a731c31c5fd81139afdc5160a1049e8f0ef22db472d6dd5b1a8deecb1010",
+  "receipt_sha256": "a983b7cdfb15e8d269e1ea18b42b7788c7fa38dee0a03a0ab597f2065095d150",
   "schema_version": 1,
   "scope": "PUBLIC_PUBLISHER_RESPONSE_OBSERVATIONS_NOT_BENCHMARK_TRUTH",
   "source_document_bytes_stored": 0,
