@@ -1,5 +1,5 @@
 {
-  "as_of_utc_date": "2026-12-27",
+  "as_of_utc_date": "2026-12-28",
   "buyer_opportunity_truth": false,
   "contract_award_window": [
     "2025-10-01",
@@ -35,7 +35,7 @@
   "publisher_readbacks_unavailable": 2,
   "publisher_source_anchor_id": "c95ab3d08065c413405b611483719c147a03d675d8d736ed2321a924f368421e",
   "realized_recovery_cents": 0,
-  "receipt_sha256": "160c55345a096a9fc462dda7a8b7927940ad9307c87201ed2e4c0b72066d6493",
+  "receipt_sha256": "6cda71a4807a61db5dbca3879bd59e2ff123b200f99fc12feac4c303bb61debc",
   "recipient_identifiers_stored": 0,
   "repeated_source_rows": 0,
   "sample_net_awarded_amount_minor": 47362792729984,
