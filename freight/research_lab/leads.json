@@ -5607,6 +5607,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "freightrecovery"
+      ],
+      "first_seen": "2026-12-29",
+      "id": "62cd1bdb96e9b36b349467f99ad3f132f7c2bd58a6f88557f43da747246e477e",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "zenodo.org",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://zenodo.org/records/25760793"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "recoveryos"
       ],
       "first_seen": "2026-10-23",
@@ -14681,6 +14697,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "62132abd51a9f7513246dfd91a61c67b34a4e7cecf056d6781ffd6a40308d6bd",
+  "entries_sha256": "92a4fb40c352b693866c853706df2fbc465ef59dfccfa418f794c96df8552d8f",
   "schema_version": 1
 }
