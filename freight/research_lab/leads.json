@@ -9992,6 +9992,22 @@
       "commercial_reuse_authorized": false,
       "document_bytes_stored": false,
       "engines": [
+        "capturebrief"
+      ],
+      "first_seen": "2026-12-30",
+      "id": "af8a6de904ccf6c90dd0464f21516f56e2ae8893bbcfa94050f3e48f1a5af03a",
+      "independent_ground_truth": false,
+      "independent_payment_verified": false,
+      "publisher": "github.com",
+      "recovered_cash_verified": false,
+      "rights_state": "UNVERIFIED_EXTERNAL_SOURCE_RIGHTS_HOLD",
+      "truth_state": "UNVERIFIED_NOT_INDEPENDENT_GROUND_TRUTH",
+      "url": "https://github.com/dimondimon48-droid/apify-us-federal-contracts-grants-mcp"
+    },
+    {
+      "commercial_reuse_authorized": false,
+      "document_bytes_stored": false,
+      "engines": [
         "freightrecovery"
       ],
       "first_seen": "2026-10-24",
@@ -14697,6 +14713,6 @@
       "url": "https://zenodo.org/records/21977764"
     }
   ],
-  "entries_sha256": "92a4fb40c352b693866c853706df2fbc465ef59dfccfa418f794c96df8552d8f",
+  "entries_sha256": "5a82bf2485753b0a31d8c7559c756ef6c98ad653ed6658a97b77c2b834eeffb5",
   "schema_version": 1
 }
