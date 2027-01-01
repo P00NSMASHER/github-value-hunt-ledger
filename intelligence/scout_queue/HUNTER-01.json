@@ -1,15 +1,69 @@
 {
   "api_metrics": {
-    "api_requests": 66,
+    "api_requests": 67,
     "known_revision_skips": 0,
     "rate_limit_sleeps": 0,
     "retries": 0,
-    "revision_cache_hits": 1,
-    "root_cache_hits": 1
+    "revision_cache_hits": 0,
+    "root_cache_hits": 0
   },
   "authority": "PRE_VERIFICATION_DISCOVERY_ONLY",
   "candidate_count": 16,
   "candidates": [
+    {
+      "archived": false,
+      "default_branch": "main",
+      "description": "Archive market data, news, and economic calendars for AI agents. Find gaps in price data and replay the headlines available at a given time.",
+      "discovery_query": "market data replay",
+      "exact_revision": "608ec180f0601703bd54167355b611bd79633e04",
+      "forks": 1,
+      "primary_language": "Python",
+      "published_license_spdx": "Apache-2.0",
+      "pushed_at": "2027-01-01T11:39:02Z",
+      "repository": "FlowLLM-AI/finance-mcp",
+      "root_code_signals": [
+        ".github",
+        "docker-compose.yml",
+        "dockerfile",
+        "pyproject.toml",
+        "tests"
+      ],
+      "size_kb": 6048,
+      "stars": 26,
+      "status": "PRE_VERIFICATION_CANDIDATE",
+      "topics": [
+        "agent-skills",
+        "ai-agents",
+        "binance",
+        "cli",
+        "data-quality",
+        "finance",
+        "finance-mcp",
+        "financial-data",
+        "financial-news",
+        "market-data",
+        "mcp",
+        "mcp-server",
+        "model-context-protocol",
+        "news-archive",
+        "python",
+        "time-series",
+        "tushare"
+      ],
+      "triage_components": {
+        "activity": 15,
+        "description": 4,
+        "forks": 1,
+        "license_metadata": 5,
+        "not_archived": 5,
+        "root_code_signals": 12,
+        "stars": 6,
+        "substantive_size": 4,
+        "topics": 5
+      },
+      "triage_score": 57,
+      "url": "https://github.com/FlowLLM-AI/finance-mcp"
+    },
     {
       "archived": false,
       "default_branch": "main",
@@ -62,6 +116,49 @@
     {
       "archived": false,
       "default_branch": "main",
+      "description": "Review AI trade proposals, compare Green and Red Team decisions, and manage connected broker accounts.",
+      "discovery_query": "tradier",
+      "exact_revision": "207de896d440eb3e9d0c96ec399671514dd1abf2",
+      "forks": 0,
+      "primary_language": "TypeScript",
+      "published_license_spdx": "Apache-2.0",
+      "pushed_at": "2027-01-01T07:06:19Z",
+      "repository": "Simple-With-Us/Socratic-Trade",
+      "root_code_signals": [
+        ".github",
+        "app",
+        "dockerfile",
+        "package.json",
+        "src",
+        "test"
+      ],
+      "size_kb": 100828,
+      "stars": 2,
+      "status": "PRE_VERIFICATION_CANDIDATE",
+      "topics": [
+        "ai-assistant",
+        "alpaca",
+        "robinhood",
+        "tradier",
+        "trading"
+      ],
+      "triage_components": {
+        "activity": 15,
+        "description": 4,
+        "forks": 0,
+        "license_metadata": 5,
+        "not_archived": 5,
+        "root_code_signals": 14,
+        "stars": 2,
+        "substantive_size": 4,
+        "topics": 5
+      },
+      "triage_score": 54,
+      "url": "https://github.com/Simple-With-Us/Socratic-Trade"
+    },
+    {
+      "archived": false,
+      "default_branch": "main",
       "description": "Honest-by-construction AI strategy lab for crypto futures: describe a target, an agent writes the strategy, a Rust engine backtests it, and walk-forward plus a fenced holdout decide if it counts. macOS app + MCP server.",
       "discovery_query": "walk forward backtesting",
       "exact_revision": "38142022a73a2c901eadb3eea317ee687c4cd4ab",
@@ -70,6 +167,7 @@
       "published_license_spdx": "NOASSERTION",
       "pushed_at": "2026-11-07T06:41:41Z",
       "repository": "pulseai-labs/pulse-trader",
+      "retained_unreviewed": true,
       "root_code_signals": [
         ".github",
         "cargo.toml",
@@ -118,6 +216,7 @@
       "published_license_spdx": "MIT",
       "pushed_at": "2026-11-06T06:27:19Z",
       "repository": "0xArchiveIO/sdk-typescript",
+      "retained_unreviewed": true,
       "root_code_signals": [
         ".github",
         "package.json",
@@ -199,6 +298,51 @@
     {
       "archived": false,
       "default_branch": "main",
+      "description": "Can ML beat simple trading rules on seven US tech stocks? Walk-forward tests, trading costs and honest uncertainty. FastAPI and React.",
+      "discovery_query": "walk forward backtesting",
+      "exact_revision": "a4d3866204b21a86444c2f5981e9720ae7fbea52",
+      "forks": 0,
+      "primary_language": "Python",
+      "published_license_spdx": "MIT",
+      "pushed_at": "2027-01-01T20:00:32Z",
+      "repository": "Muzzamil-Codes-dev/finsight-ai",
+      "root_code_signals": [
+        ".github",
+        "app",
+        "dockerfile",
+        "src",
+        "tests"
+      ],
+      "size_kb": 366,
+      "stars": 1,
+      "status": "PRE_VERIFICATION_CANDIDATE",
+      "topics": [
+        "backtesting",
+        "fastapi",
+        "lightgbm",
+        "machine-learning",
+        "python",
+        "quantitative-finance",
+        "react",
+        "typescript"
+      ],
+      "triage_components": {
+        "activity": 15,
+        "description": 4,
+        "forks": 0,
+        "license_metadata": 5,
+        "not_archived": 5,
+        "root_code_signals": 13,
+        "stars": 1,
+        "substantive_size": 4,
+        "topics": 5
+      },
+      "triage_score": 52,
+      "url": "https://github.com/Muzzamil-Codes-dev/finsight-ai"
+    },
+    {
+      "archived": false,
+      "default_branch": "main",
       "description": "Tradier market data, accounts and trading for Open Meridian, a data, custody and connectivity plugin",
       "discovery_query": "tradier",
       "exact_revision": "5601c2439c635d3f15aaf924e26ecfe477198b0d",
@@ -207,6 +351,7 @@
       "published_license_spdx": "Apache-2.0",
       "pushed_at": "2026-11-03T04:12:25Z",
       "repository": "open-meridian/plugin-tradier",
+      "retained_unreviewed": true,
       "root_code_signals": [
         ".github",
         "dockerfile",
@@ -396,43 +541,6 @@
       },
       "triage_score": 50,
       "url": "https://github.com/arhancanli/alphac"
-    },
-    {
-      "archived": false,
-      "default_branch": "main",
-      "description": "AI-assisted trading workspace for Alpaca, Tradier, and Robinhood with human-in-the-loop proposal review and risk tracking.",
-      "discovery_query": "tradier",
-      "exact_revision": "d8ad3c7de741b5384a837c42b683b1c561183212",
-      "forks": 0,
-      "primary_language": "TypeScript",
-      "published_license_spdx": "Apache-2.0",
-      "pushed_at": "2026-11-07T06:36:04Z",
-      "repository": "Simple-With-Us/Socratic-Trade",
-      "root_code_signals": [
-        ".github",
-        "app",
-        "dockerfile",
-        "package.json",
-        "src",
-        "test"
-      ],
-      "size_kb": 77006,
-      "stars": 2,
-      "status": "PRE_VERIFICATION_CANDIDATE",
-      "topics": [],
-      "triage_components": {
-        "activity": 15,
-        "description": 4,
-        "forks": 0,
-        "license_metadata": 5,
-        "not_archived": 5,
-        "root_code_signals": 14,
-        "stars": 2,
-        "substantive_size": 4,
-        "topics": 0
-      },
-      "triage_score": 49,
-      "url": "https://github.com/Simple-With-Us/Socratic-Trade"
     },
     {
       "archived": false,
@@ -659,100 +767,11 @@
       },
       "triage_score": 47,
       "url": "https://github.com/anusharama100/marketpulse"
-    },
-    {
-      "archived": false,
-      "default_branch": "main",
-      "description": "Forecasting hourly MISO grid demand and benchmarking it against the grid operator's own day ahead forecast. EIA API, Open-Meteo, walk forward backtest.",
-      "discovery_query": "walk forward backtesting",
-      "exact_revision": "d50197c95dc61022eef74077f1c3c749531b43c4",
-      "forks": 0,
-      "primary_language": "Python",
-      "published_license_spdx": "MIT",
-      "pushed_at": "2026-11-05T19:11:13Z",
-      "repository": "austi20/miso-demand-forecaster",
-      "retained_unreviewed": true,
-      "root_code_signals": [
-        ".github",
-        "src",
-        "tests"
-      ],
-      "size_kb": 354,
-      "stars": 0,
-      "status": "PRE_VERIFICATION_CANDIDATE",
-      "topics": [
-        "data-science",
-        "eia",
-        "electricity",
-        "energy",
-        "forecasting",
-        "mlops",
-        "pandas",
-        "python",
-        "time-series"
-      ],
-      "triage_components": {
-        "activity": 15,
-        "description": 4,
-        "forks": 0,
-        "license_metadata": 5,
-        "not_archived": 5,
-        "root_code_signals": 9,
-        "stars": 0,
-        "substantive_size": 4,
-        "topics": 5
-      },
-      "triage_score": 47,
-      "url": "https://github.com/austi20/miso-demand-forecaster"
-    },
-    {
-      "archived": false,
-      "default_branch": "master",
-      "description": "Open-source Python toolkit for quantitative research on Borsa Istanbul (BIST): data, features, walk-forward backtesting, risk/portfolio, backtest robustness (CPCV/PBO), diagnostics, reports, paper-trading bridge.",
-      "discovery_query": "walk forward trading backtest python open source",
-      "exact_revision": "27a690bb1073c43bf1145eae82c1545567a00482",
-      "forks": 0,
-      "primary_language": "Python",
-      "published_license_spdx": "MIT",
-      "pushed_at": "2026-10-10T13:45:42Z",
-      "repository": "HaasEnjoyer/quanttro",
-      "retained_unreviewed": true,
-      "root_code_signals": [
-        "pyproject.toml",
-        "tests"
-      ],
-      "size_kb": 260,
-      "stars": 2,
-      "status": "PRE_VERIFICATION_CANDIDATE",
-      "topics": [
-        "algorithmic-trading",
-        "backtesting",
-        "bist",
-        "overfitting",
-        "portfolio-optimization",
-        "prop-firm",
-        "python",
-        "quantitative-finance",
-        "risk-management"
-      ],
-      "triage_components": {
-        "activity": 15,
-        "description": 4,
-        "forks": 0,
-        "license_metadata": 5,
-        "not_archived": 5,
-        "root_code_signals": 6,
-        "stars": 2,
-        "substantive_size": 4,
-        "topics": 5
-      },
-      "triage_score": 46,
-      "url": "https://github.com/HaasEnjoyer/quanttro"
     }
   ],
   "catalogs": [],
   "evidence_gate": "Verify fresh market-data provenance, realistic transaction costs, out-of-sample results and independent reproducibility; no orders or unverified alpha claims.",
-  "generated_at": "2026-11-07T08:21:22.655317+00:00",
+  "generated_at": "2027-01-01T21:16:25.323182+00:00",
   "mission": "Trading research: find independently testable data-ingestion, walk-forward backtesting and market microstructure tools; identify reproducible research edges after costs and out-of-sample checks, never execute trades or claim profits from simulations.",
   "project": "trading",
   "risk_review": [],
